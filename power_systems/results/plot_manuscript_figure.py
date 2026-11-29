@@ -9,7 +9,7 @@ A simplified version of supply_power_efficiency_frequency (plot_supply_values.py
   (downstream of the supply), supply-stage-only, system and pulsed values are left out, as is PW019-V02 (not used in any range).
 - Context classes (R1, R2, M3, H1) in grey; M3 drawn just right of 2.45 GHz. Projections and dropped sources are skipped.
 
-Run from power_systems/: python3 figures/plot_manuscript_figure.py
+Run from power_systems/results/: python3 plot_manuscript_figure.py
 """
 import csv
 import math

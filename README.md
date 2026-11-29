@@ -64,20 +64,23 @@ Source documents (PDFs) and local copies of web sources are not distributed. Eac
 
 ## Reproduce the synthesis and figures
 
-From the repository root, with Python 3 and matplotlib:
+Python 3 with matplotlib; the PEM + RWGS benchmark and one study calculation (From et al. 2024) also need cantera (`pip install -r requirements.txt`; tested with Python 3.12, matplotlib 3.10 and cantera 3.2). Run from the repository root. Every command below was run on a fresh clone.
 
-```text
-python3 literature_reforming/0_synthesis/build_synthesis.py
-python3 literature_reforming/0_synthesis/plot_manuscript_figure.py
-python3 literature_co2_splitting/0_synthesis/build_synthesis.py
-python3 literature_co2_splitting/0_synthesis/rwgs_benchmark.py   # PEM electrolysis + RWGS benchmark (our estimate; needs cantera)
-python3 literature_co2_splitting/0_synthesis/plot_manuscript_figure.py
-python3 literature_co2_splitting/0_synthesis/plot_x_vs_eta.py           # CO2 conversion vs eta_LHV (working figure)
-python3 module_scale/plot_reactor_module_scale.py
-cd power_systems/results && python3 scaleup_wall_basis.py && python3 plot_supply_values.py && python3 plot_manuscript_figure.py && python3 plot_icp_frequency_scale.py
-```
+| Output | Command | Reads |
+|---|---|---|
+| Reforming synthesis and Table 1 | `python3 literature_reforming/0_synthesis/build_synthesis.py`<br>`python3 literature_reforming/0_synthesis/make_latex_table.py` | operating points recorded in `build_synthesis.py`, `power_systems/results/supply_classes.csv` |
+| Fig. 3 (reforming) | `python3 literature_reforming/0_synthesis/plot_manuscript_figure.py` | `reforming_synthesis.csv` |
+| PEM + RWGS benchmark | `python3 literature_co2_splitting/0_synthesis/rwgs_benchmark.py` | nothing (writes `rwgs_benchmark.csv`; needs cantera) |
+| CO2 synthesis and Table 2 | `python3 literature_co2_splitting/0_synthesis/build_synthesis.py`<br>`python3 literature_co2_splitting/0_synthesis/make_latex_table.py` | operating points recorded in `build_synthesis.py`, `supply_classes.csv` |
+| Fig. 4 (CO2 splitting) and the efficiency view | `python3 literature_co2_splitting/0_synthesis/plot_manuscript_figure.py`<br>`python3 literature_co2_splitting/0_synthesis/plot_x_vs_eta.py` | `co2_synthesis.csv`, `rwgs_benchmark.csv` |
+| Fig. 5 (module scale) | `python3 module_scale/plot_reactor_module_scale.py` | both synthesis tables, study summaries |
+| Fig. 2 and the SI 1 figures | `cd power_systems/results`<br>`python3 plot_manuscript_figure.py`<br>`python3 plot_supply_values.py`<br>`python3 plot_icp_frequency_scale.py`<br>`python3 scaleup_wall_basis.py` | `supply_values.csv`, `supply_classes.csv`, `source_register.csv` |
 
-The synthesis builds read the supply-class efficiencies from `power_systems/results/supply_classes.csv`. Each source's reviewer calculations are reproduced by its `outputs/calculations.py`.
+What this reproduces, and what it does not:
+
+- **The synthesis builds do not re-read the papers.** Each `build_synthesis.py` holds the operating-point rows (conversion, power, energy per mole, evidence IDs) copied from the study summaries, including the corrections from the cross-check; running it regenerates the synthesis tables from those rows and the current supply-class efficiencies. Each row's evidence IDs lead to the records and pages behind it (see the worked example above).
+- **Reviewer calculations per study** are reproduced by each study's `outputs/calculations.py` (run from anywhere; standard library only, except From et al. 2024, which uses cantera).
+- Rerunning a plotting script rewrites the svg and pdf files with a new timestamp and new internal IDs; the figures are otherwise unchanged.
 
 ## Method and provenance
 

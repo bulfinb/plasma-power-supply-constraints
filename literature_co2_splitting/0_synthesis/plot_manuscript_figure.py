@@ -15,7 +15,7 @@ Same conventions as the reforming manuscript figure (literature_reforming/0_synt
 - PEM electrolysis + RWGS: our estimate from rwgs_benchmark.py (rwgs_benchmark.csv); marker = 50% of the feed preheat
   recovered, bar = 0-100%; electricity per CO charges only the H2 consumed to make CO.
 
-Writes figures/manuscript_figure.png/.svg/.pdf and copies the pdf/png to manuscript/figures/co2_figure.*.
+Writes figures/manuscript_figure.png/.svg/.pdf and, if the local manuscript folder exists, copies the pdf/png to manuscript/figures/co2_figure.*.
 Run from the repository root: ~/.venvs/science/bin/python literature_co2_splitting/0_synthesis/plot_manuscript_figure.py
 """
 import csv
@@ -186,6 +186,6 @@ for title, h in (("Plasma type", h_type), ("Energy basis", h_basis)):
 
 for ext in ("png", "svg", "pdf"):
     fig.savefig(FIG / f"manuscript_figure.{ext}", dpi=300, bbox_inches="tight")
-for ext in ("png", "pdf"):
+for ext in ("png", "pdf") if MS_FIG.is_dir() else ():   # local manuscript folder (not in the repository)
     shutil.copy(FIG / f"manuscript_figure.{ext}", MS_FIG / f"co2_figure.{ext}")
 print(f"{len(pts)} plasma points; SOEC system {sys_dc}->{sys_wall} at {sys_x}%")

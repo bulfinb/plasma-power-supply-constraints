@@ -14,7 +14,7 @@ power-supply manuscript figure (power_systems/results/plot_manuscript_figure.py)
 - Joule-heated pilot (From 2024, reviewer estimate SRC005-C004): filled star at the industrial-supply value with bars
   for the EC and equilibrium-conversion ranges (supply efficiency 0.97-0.98, so the paper value is barely different).
 
-Writes figures/manuscript_figure.png/.svg/.pdf and copies the pdf/png to manuscript/figures/reforming_figure.*.
+Writes figures/manuscript_figure.png/.svg/.pdf and, if the local manuscript folder exists, copies the pdf/png to manuscript/figures/reforming_figure.*.
 Run from the repository root: ~/.venvs/science/bin/python literature_reforming/0_synthesis/plot_manuscript_figure.py
 """
 import csv
@@ -200,6 +200,6 @@ for title, h in (("Reforming route", h_route), ("Plasma type", h_act), ("Energy 
 
 for ext in ("png", "svg", "pdf"):
     fig.savefig(FIG / f"manuscript_figure.{ext}", dpi=300, bbox_inches="tight")
-for ext in ("png", "pdf"):
+for ext in ("png", "pdf") if MS_FIG.is_dir() else ():   # local manuscript folder (not in the repository)
     shutil.copy(FIG / f"manuscript_figure.{ext}", MS_FIG / f"reforming_figure.{ext}")
 print(f"{len(pts)} plasma points; wrote", FIG / "manuscript_figure.png")

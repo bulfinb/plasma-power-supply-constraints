@@ -1,0 +1,2 @@
+matplotlib>=3.9,<4
+cantera>=3.0,<4   # only for rwgs_benchmark.py and From_CEJ_2024_eSMR_Biogas/outputs/calculations.py
