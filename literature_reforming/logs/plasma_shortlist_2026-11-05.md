@@ -1,5 +1,7 @@
 # Plasma reforming shortlist, round 1 (fresh search)
 
+> Historical working list. The final selection and its status at submission are in [search_and_selection_log.md](search_and_selection_log.md).
+
 Prepared 2026-11-05 by Claude (AI). Replaces benchmark_reading_shortlist.md as the working list for now; that file is kept unchanged.
 
 Aim: experimental plasma reforming (SMR, DRM, mixed steam/CO2) that goes beyond proof of concept: kW-scale or integrated systems that report conversion together with an energy metric. Searches, screening decisions and the full record list are in [search_and_selection_log.md](search_and_selection_log.md). The search used a general web search tool, not Scopus/Web of Science, so it is a starting set, not a complete search.

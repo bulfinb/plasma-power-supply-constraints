@@ -1,5 +1,7 @@
 # Plasma reforming: benchmark-oriented download shortlist
 
+> Historical working list (2026-10-29), superseded by [plasma_shortlist_2026-11-05.md](plasma_shortlist_2026-11-05.md). The final selection is in [search_and_selection_log.md](search_and_selection_log.md).
+
 Prepared 2026-10-29. Purpose: select experimental demonstrations for the extraction workflow, prioritising useful scale, integration and energy reporting over small-cell plasma-effect studies. Geng (2022, plasma SMR) is already extracted and is not counted here. The electrically heated benchmarks are also extracted: From (2024, Topsoe eSMR pilot plant on biogas, SRC005) as the primary Joule-heated benchmark and Wismann (2019, lab-scale Joule-heated SMR, SRC001) as its complement.
 
 This is a screening shortlist, not a completed extraction or a verified ranking of efficiencies/technology readiness. Citations and selection indicators were checked against publisher pages, author-hosted papers or institutional records. Most full manuscripts and ESI have not yet been audited. Performance maxima are separate reported indicators unless explicitly matched; power ratings, absorbed power and total plant electricity must remain distinct. SMR, DRM and mixed steam/CO2 reforming are separate comparison groups.

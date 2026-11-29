@@ -61,3 +61,12 @@ Started 2026-11-09. First searches 2026-11-11 (Claude, general web search tool; 
 | CR028 | Kelly, Verheyen, Cowley & Bogaerts (2022) Chem 8, 2797-2816 | CS018 | not shortlisted | - | Mars conditions, about 0.1 atm | Claude (AI) / 2026-11-11 |  |  |
 | CR029 | Indarto et al. (2006) Environ. Eng. Sci. 23, 1033-1043 | CS017 | exclude | - | N2 dilution | Claude (AI) / 2026-11-11 |  |  |
 | CR030 | Küngas (2020) J. Electrochem. Soc. 167, 044508. 10.1149/1945-7111/ab7099 | (RV006, chosen directly) | benchmark | include (approved by BB 2026-11-12) | SOEC benchmark: stack EPC and durability; conversion and purity not reported | Claude (AI) / 2026-11-12 | | SRC025 |
+
+## Status at submission (2026-11-29)
+
+Added so that the table above reads correctly; the entries above are left as recorded.
+
+- Included sources are the records with a source ID in the last column (CR001-CR010, CR022, CR030).
+- CR021 (Wang et al. 2012, packed-bed DBD) was not checked against the full text and is not included.
+- Historical microwave results (Legasov 1978; Asisov 1983; 80-90 % efficiency in supersonic flow at 100-200 mbar) were considered and not included: they have not been reproduced since (Bogaerts & Centi 2020, RV004; Bongers et al. 2017, SRC018-E016). Recorded in [plasma_shortlist_2026-11-11.md](plasma_shortlist_2026-11-11.md), "Considered and not proposed".
+- Scopus and Web of Science were not searched; see the article's Methods.

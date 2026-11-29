@@ -87,3 +87,12 @@ Title/abstract decisions are from abstracts, repository records or the first pag
 | R028 | BASF/SABIC/Linde electrically heated steam cracking furnace, Ludwigshafen (6 MW) | S032 | exclude |  | Steam cracking, not reforming (cited in the manuscript introduction) | Claude / 2026-11-20 | |  |
 | R029 | e-REFORMER, Appl. Energy (2025), ScienceDirect S0306261925013558 | S025, S026 | exclude |  | Process simulation only | Claude / 2026-11-20 | |  |
 | R030 | Kaufmann, Quade, Buschmann, Chinnaraj, Birke & Rößner (2026) J. CO2 Util. 105, 103347. 10.1016/j.jcou.2026.103347 | S034 | include | include (full text read 2026-11-26; no ESI) | DRM (CO2/CH4 50/50, 60/40) in a rotating DC glow-to-arc discharge, 20-40 mm gap, ~0.5-1.7 kW, power-electronic current control (no ballast); X_tot 40-68%; pure-CO2 and pure-CH4 runs out of scope | Claude / 2026-11-26 | BB / 2026-11-26 | SRC027 |
+
+## Status at submission (2026-11-29)
+
+Added so that the table above reads correctly; the entries above are left as recorded.
+
+- Included plasma studies are the records with a source ID in the last column (R001-R005, R007-R009, R020, R030). Records still marked "pending" (R006, R010-R013, R015, R018, R019) were not taken forward and not extracted; the reasons for R006-R015 are in [plasma_shortlist_2026-11-05.md](plasma_shortlist_2026-11-05.md) ("Remaining longlist"); no reason was recorded for R018 and R019.
+- R021, R022, R023 and R025 were read as context for the Joule-heated benchmark and not extracted. R024 (EReTech pilot): no published results found.
+- The benchmark sources SRC001 and SRC003-SRC006 were chosen before this log was started (extractions 2026-10-28 to 2026-11-04; [processing_log.md](processing_log.md)).
+- The Scopus or Web of Science searches mentioned above were not run. Discovery stayed with the web search tool, citation searches and BB's Google Scholar recency check (round 3), as stated in the article's Methods.

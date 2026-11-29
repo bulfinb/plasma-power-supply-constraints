@@ -90,3 +90,5 @@ Each paper gets a one-line summary of what agreed, then one row per difference t
   - Yong's chamber volume is undefined.
   - Van Laer's applied power is not the plasma power.
 - **Status:** all sources remain ai_checked; human verification is still pending. Start with the corrected rows and the critical findings above.
+
+Update 2026-11-29: the "human verification pending" status above was written at the time of the cross-check. BB's human checks were made afterwards (2026-11-20 to 2026-11-27) and are recorded in [human_checks/summary.csv](../../human_checks/summary.csv).

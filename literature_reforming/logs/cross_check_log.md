@@ -126,3 +126,5 @@ Actions without a name were decided by Claude; BB's decisions are marked (BB, da
 - **Kept ours:** plasma-basis headline with labelled interpolation at OP001/OP003 (XR011), OP001 geometry (XR012), point choice and readings (XR013, XR014).
 - **Confirmed independently:** EC_CH4 on the supply side (640 / 1080 / ~1320 kJ/mol), the plasma-basis reading of the author maxima, the combined-reactant author cost, and the unresolved 1660 W vs SEI x flow power.
 - **Status:** ai_checked; human verification pending.
+
+Update 2026-11-29: the "human verification pending" status above was written at the time of the cross-check. BB's human checks were made afterwards (2026-11-20 to 2026-11-27) and are recorded in [human_checks/summary.csv](../../human_checks/summary.csv).

@@ -89,3 +89,5 @@ GPT also extracted all klystron tube data in PW014 (H1, context) and every catal
   - one clarification (R1; XP005).
 - **Downstream:** supply_values.csv, supply_classes.csv, the scale-up note, the supply figures, the wall-basis table and both syntheses and their figures were regenerated. No conclusion changes; the 915 MHz industrial-supply estimates now carry a ~+/-6% band.
 - **Status:** values remain ai_checked; human verification is still pending.
+
+Update 2026-11-29: the "human verification pending" status above was written at the time of the cross-check. BB's human checks were made afterwards (2026-11-20 to 2026-11-27) and are recorded in [human_checks/summary.csv](../../human_checks/summary.csv).
