@@ -102,9 +102,12 @@ for r in joule:
 for fr in FIRED:
     T = "871" if "Lewis" in fr["key"] else "900--950"
     p = "28.3" if "Lewis" in fr["key"] else "$\\sim$28"
-    L.append(" & ".join([rf"\citet{{{key(fr['key'])}}}", "SMR", "fired furnace (design)", "--", T, p, "--"]) + r" \\")
+    q = r"$2.6\times10^{5}$$^{f}$" if "Lewis" in fr["key"] else r"$9.6\times10^{4}$$^{f}$"   # heat absorbed by process gas
+    L.append(" & ".join([rf"\citet{{{key(fr['key'])}}}", "SMR", "fired furnace (design)", q, T, p, "--"]) + r" \\")
 L += [r"\bottomrule", r"\end{tabular}", r"\end{adjustbox}",
-      r"\par\smallskip{\raggedright\footnotesize $^{e}$ Our estimate from the reported capacity (Supporting Information~2). "
+      r"\par\smallskip{\raggedright\footnotesize $^{e}$ Estimated from the reported capacity (Supporting Information~2). "
+      r"$^{f}$ Heat absorbed by the process gas in the reformer: estimated from the stream table \citep{Lewis2022} "
+      r"and the stated radiant duty \citep{Collodi2017}; burner fuel 448 and 175~MW (HHV) (Supporting Information~2). "
       r"NR = not reported.\par}", r"\end{table}"]
 (HERE / "reforming_table.tex").write_text("\n".join(L) + "\n", encoding="utf-8")
 print(f"wrote reforming_table.tex: {len(plasma)} plasma, {len(joule)} Joule, {len(FIRED)} fired rows")
