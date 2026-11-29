@@ -2,12 +2,12 @@
 
 Brendan Bulfin, University College Cork.
 
-Evidence base for an analysis of plasma reactors for two strongly endothermic gas-phase conversions, methane reforming and CO2 splitting, and of the power supplies needed to run them, compared with fired, Joule-heated and electrochemical benchmarks (B. Bulfin, manuscript in preparation). Every number used in the review can be traced from the manuscript figures to the synthesis tables, to an evidence record, and to a page of the source document.
+This repository accompanies an analysis of plasma-driven methane reforming and CO₂ splitting (B. Bulfin, manuscript in preparation). It brings together published reactor results and industrial power-supply data to ask how supply losses affect estimated wall-plug electricity demand, and how the power available from a single supply shapes reactor scale-up. The evidence records and calculation scripts show how the plasma results were put on a common basis and compared with Joule-heated, fired and electrochemical benchmarks. Every number used can be traced from the figures to the synthesis tables, to an evidence record, and to a page of the source document (see the [worked example](#worked-example-one-point-in-fig-4)).
 
 | Topic | Reaction (298 K) | Benchmarks | Folder | Sources |
 |---|---|---|---|---|
 | Methane reforming | SMR +206, DRM +247 kJ/mol CH4 | Joule-heated eSMR pilot; fired SMR design studies | [literature_reforming/](literature_reforming/) | 11 plasma studies, 5 benchmark sources |
-| CO2 splitting | CO2 -> CO + 1/2 O2, +283 kJ/mol | Solid oxide electrolysis (SOEC) | [literature_co2_splitting/](literature_co2_splitting/) | 10 plasma studies, 2 SOEC sources |
+| CO2 splitting | CO2 -> CO + 1/2 O2, +283 kJ/mol | Solid oxide electrolysis (SOEC); PEM electrolysis + RWGS (our estimate) | [literature_co2_splitting/](literature_co2_splitting/) | 10 plasma studies, 2 SOEC sources |
 | Power supplies | - | Industrial supplies by technology class | [power_systems/](power_systems/) | 51 supply sources, 208 values |
 
 ## Guide to the paper
@@ -31,14 +31,6 @@ The 2.45 GHz microwave point of Kiefer et al. (2024), one of the few plasma resu
 3. **Evidence to calculation.** [`calculations.py`](literature_co2_splitting/Kiefer_CEJ_2024_MW_CO2/outputs/calculations.py) reproduces 19.6 kWh/Nm3 from the reported flow, absorbed power, conversion and efficiency (`SRC016-E046`), and the [extraction](literature_co2_splitting/Kiefer_CEJ_2024_MW_CO2/outputs/extraction.md) gives the DOI and the SHA-256 of the PDF used.
 
 The same path works for every plotted point: the `evidence` column of each synthesis table names the records, and each record names its page.
-
-## The angle of this analysis
-
-Plasma studies usually report energy at the discharge, measured with laboratory supplies and with no heat recovery. This analysis first puts the demonstrated results on a common basis (conversion against electricity per mole of methane converted, or per Nm3 of CO), then asks a scale-up question:
-
-> If each reactor type were built with representative, industrially available power supplies, what would its electricity demand at the wall be, compared with Joule-heated, fired and electrochemical routes?
-
-Each supply technology (DC rectifier, kHz inverter, RF generator, 915 MHz or 2.45 GHz microwave source, pulsed supply) comes in a limited range of unit powers, with a characteristic wall-plug efficiency, cost and lifetime. Applying these to the reactor results shows how much electricity is lost before it reaches the plasma, and which combinations of plasma type, frequency and scale are realistic. Heat integration (steam raising, product heat, quenching) and product separation are the other terms that separate a laboratory result from a process; they are discussed but mostly not reported in the sources.
 
 ## Repository layout
 
