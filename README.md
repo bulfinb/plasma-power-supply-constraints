@@ -38,6 +38,8 @@ literature_reforming/              methane reforming
     outputs/evidence.csv           every value used, with document, page, locator and quote
     outputs/calculations.py        reviewer calculations (reproduces the values in extraction.md)
 literature_co2_splitting/          CO2 splitting, same layout (co2_synthesis.csv in 0_synthesis/)
+module_scale/                      largest single-module power per reactor type (manuscript Fig. 5):
+                                   plot_reactor_module_scale.py, reactor_module_scale.csv (bars with evidence), caption, figures/
 power_systems/                     industrial power-supply data (mainly manufacturer and patent sources)
   README.md, workflow.md           folder guide and extraction rules
   results/                         source_register.csv, supply_values.csv, supply_classes.csv,
@@ -60,7 +62,9 @@ python3 literature_reforming/0_synthesis/plot_manuscript_figure.py
 python3 literature_co2_splitting/0_synthesis/build_synthesis.py
 python3 literature_co2_splitting/0_synthesis/rwgs_benchmark.py   # PEM electrolysis + RWGS benchmark (our estimate; needs cantera)
 python3 literature_co2_splitting/0_synthesis/plot_manuscript_figure.py
-cd power_systems/results && python3 scaleup_wall_basis.py && python3 plot_supply_values.py && python3 plot_manuscript_figure.py
+python3 literature_co2_splitting/0_synthesis/plot_x_vs_eta.py           # CO2 conversion vs eta_LHV (working figure)
+python3 module_scale/plot_reactor_module_scale.py
+cd power_systems/results && python3 scaleup_wall_basis.py && python3 plot_supply_values.py && python3 plot_manuscript_figure.py && python3 plot_icp_frequency_scale.py
 ```
 
 The synthesis builds read the supply-class efficiencies from `power_systems/results/supply_classes.csv`. Each source's reviewer calculations are reproduced by its `outputs/calculations.py`.

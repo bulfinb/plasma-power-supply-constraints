@@ -4,7 +4,7 @@ Industrial power-supply data for the scale-up assessment: efficiency, unit power
 
 ## Structure
 
-Top level: README and workflow. `results/` holds the data tables, the scripts and (in `figures/`) the figures; `logs/` the processing, cross-check and human-check records; `notes/` the written analysis and to-do lists.
+Top level: README and workflow. `results/` holds the data tables, the scripts and (in `figures/`) the figures; `logs/` the processing and cross-check records (human checks are in `../human_checks/`); `notes/` the written analysis and to-do lists.
 
 | Path | Content |
 |---|---|
@@ -19,14 +19,15 @@ Top level: README and workflow. `results/` holds the data tables, the scripts an
 | [notes/reactor_matching.md](notes/reactor_matching.md) | Voltage, impedance and matching between supply and reactor (illustrative calculations) |
 | [results/](results/) (scripts) | `plot_supply_values.py` (cost per kW; power and efficiency vs frequency; cost vs unit size; class map), `plot_manuscript_figure.py`, `plot_icp_frequency_scale.py` (ICP torch frequency against diameter and power), `scaleup_wall_basis.py` (writes `scaleup_wall_basis.csv`, the wall-basis EC_CH4 table), `requirements.txt` |
 | [results/figures/](results/figures/) | Figures produced by the scripts |
+| [notes/relevance_review_2026-11-23.md](notes/relevance_review_2026-11-23.md) | Relevance review that led to the 16 dropped sources |
 | [notes/BB_search.txt](notes/BB_search.txt) | Sources that need manual retrieval |
 | [notes/suggested_quote_requests.txt](notes/suggested_quote_requests.txt) | Vendor budgetary quotes to request |
 | `source_archive/` | Local copies, one folder per PW ID (gitignored; not redistributed) |
 
-## Status (2026-11-10)
+## Status (2026-11-29)
 
-- 50 sources registered (PW049 dropped). 141 values extracted from archived copies, each with location and quote: 139 ai_checked, 2 unverified because no local copy is held yet (see notes/BB_search.txt).
-- Human verification not yet started (use [../human_checks/](../human_checks/)).
+- 67 sources registered, 51 active and 16 dropped (kept on record). 208 values are retained (from the active sources and six literature sources), each with location and quote: 47 human_verified, 159 ai_checked and 2 not yet checked (PW022-V05/V06, rectifier lifetimes added after the GPT cross-check).
+- Human check (2026-11-27): the values behind each adopted efficiency range and the extreme points in the manuscript power-supply figure; one boundary description corrected (HC001), no value changed. Records in [../human_checks/](../human_checks/).
 - Re-extraction corrected several values cited before 2026-11-10; the changes are listed in [notes/scaleup_assessment.md](notes/scaleup_assessment.md).
 - Supply cost per kW is still sparse, especially for kHz inverters and RF generators.
 
