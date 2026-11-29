@@ -3,7 +3,8 @@
 Reads the two synthesis CSVs (literature_reforming/0_synthesis/reforming_synthesis.csv,
 literature_co2_splitting/0_synthesis/co2_synthesis.csv) and uses explicitly documented source-wide sweep
 maxima (SWEEP_MAXIMA below) where a source's short_summary.txt covers more operating points than the
-synthesis tables.
+synthesis tables, and one scale-only record (SCALE_ONLY: a source not extracted, whose operating power was
+checked by BB).
 
 These are electrical operating powers, not throughput or industrial size limits.
 Reported measurement boundaries differ; no supply-efficiency corrections are made.
@@ -43,6 +44,7 @@ SOURCE_CATEGORY = {
         "SRC007": 0, "SRC008": 1, "SRC010": 1, "SRC009": 2,
         "SRC011": 3, "SRC012": 4, "SRC014": 4, "SRC015": 5, "SRC027": 5,
         "SRC002": 6, "SRC013": 6,
+        "SRC029": 3, "SRC030": 3, "R015": 3,
     },
     "CO2 splitting": {
         "SRC018": 1, "SRC016": 3, "SRC017": 3, "SRC019": 4,
@@ -73,6 +75,15 @@ SWEEP_MAXIMA = (
     ("CO2 splitting", "SRC023", "Yong 2023", .030, "deposited", False,
      "Yong_PSST_2023_NRP_CO2",
      "1000 microjoules per pulse x 30 kHz = 30 W deposited; batch reactor, not continuous flow. Highest synthesis point 24 W."),
+)
+
+
+# Demonstrated scale from a source that is not extracted (scale only), with the record of the human check.
+SCALE_ONLY = (
+    ("Reforming", "R015", "Chun 2017", 6.0, "absorbed MW", False, "human_checks/summary.csv",
+     "Chun, Hong & Choi 2017, J. CO2 Util. 19, 221-229: 2.45 GHz torch at 3-6 kW, 30 L/min CO2/CH4 1:1; "
+     "scale confirmed by BB (R015). Not extracted: its outlet flows give an oxygen balance of 114-129%, so its "
+     "conversion and energy results are not used."),
 )
 
 
@@ -107,6 +118,11 @@ def candidates():
         results.append(dict(application=app, category=SOURCE_CATEGORY[app][sid],
             source_id=sid, source=source, power_kw=power, boundary=boundary,
             approximate=approx, evidence=evidence.as_posix(), notes=note))
+    for app, sid, source, power, boundary, approx, record, note in SCALE_ONLY:
+        if not (ROOT / record).is_file():
+            raise FileNotFoundError(ROOT / record)
+        results.append(dict(application=app, category=SOURCE_CATEGORY[app][sid], source_id=sid, source=source,
+            power_kw=power, boundary=boundary, approximate=approx, evidence=f"{record}: {sid}", notes=note))
     return results
 
 
