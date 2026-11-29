@@ -15,8 +15,8 @@ Evidence base for an analysis of plasma reactors for two strongly endothermic ga
 | If you are reading | Figure and data | Assumptions and records | Sources |
 |---|---|---|---|
 | **Fig. 2, SI 1**: power supplies | [figure](power_systems/results/figures/manuscript_figure.png), [plotting script](power_systems/results/plot_manuscript_figure.py) | [supply classes](power_systems/results/supply_classes.csv) (efficiency ranges and the values behind them), [value records](power_systems/results/supply_values.csv) | [source register](power_systems/results/source_register.csv), [folder guide](power_systems/README.md) |
-| **Fig. 3, Table 1, SI 2**: methane reforming | [figure](literature_reforming/0_synthesis/figures/manuscript_figure.png), [synthesis table](literature_reforming/0_synthesis/reforming_synthesis.csv), [readable tables](literature_reforming/0_synthesis/reforming_synthesis_tables.md) | [build script](literature_reforming/0_synthesis/build_synthesis.py), [wall-basis estimates](power_systems/results/scaleup_wall_basis.csv) | one folder per study in [literature_reforming/](literature_reforming/); list [below](#sources) |
-| **Fig. 4, Table 2, SI 3**: CO2 splitting | [figure](literature_co2_splitting/0_synthesis/figures/manuscript_figure.png), [synthesis table](literature_co2_splitting/0_synthesis/co2_synthesis.csv), [readable tables](literature_co2_splitting/0_synthesis/co2_synthesis_tables.md), [efficiency view](literature_co2_splitting/0_synthesis/figures/co2_x_vs_eta_lhv.png) | [build script](literature_co2_splitting/0_synthesis/build_synthesis.py), [PEM + RWGS benchmark](literature_co2_splitting/0_synthesis/rwgs_benchmark.py) ([result](literature_co2_splitting/0_synthesis/rwgs_benchmark.csv)) | one folder per study in [literature_co2_splitting/](literature_co2_splitting/); list [below](#sources) |
+| **Fig. 3, Table 1, SI 2**: methane reforming | [figure](literature_reforming/0_synthesis/figures/manuscript_figure.png), [synthesis table](literature_reforming/0_synthesis/reforming_synthesis.csv), [readable tables](literature_reforming/0_synthesis/reforming_synthesis_tables.md) | [build script](literature_reforming/0_synthesis/build_synthesis.py), [wall-basis estimates](power_systems/results/scaleup_wall_basis.csv) | one folder per study in [literature_reforming/](literature_reforming/); [study list](literature_reforming/README.md#studies) |
+| **Fig. 4, Table 2, SI 3**: CO2 splitting | [figure](literature_co2_splitting/0_synthesis/figures/manuscript_figure.png), [synthesis table](literature_co2_splitting/0_synthesis/co2_synthesis.csv), [readable tables](literature_co2_splitting/0_synthesis/co2_synthesis_tables.md), [efficiency view](literature_co2_splitting/0_synthesis/figures/co2_x_vs_eta_lhv.png) | [build script](literature_co2_splitting/0_synthesis/build_synthesis.py), [PEM + RWGS benchmark](literature_co2_splitting/0_synthesis/rwgs_benchmark.py) ([result](literature_co2_splitting/0_synthesis/rwgs_benchmark.csv)) | one folder per study in [literature_co2_splitting/](literature_co2_splitting/); [study list](literature_co2_splitting/README.md#studies) |
 | **Fig. 5**: reactor module scale | [figure](module_scale/figures/reactor_module_scale.png), [bar data with evidence](module_scale/reactor_module_scale.csv) | [plotting script](module_scale/plot_reactor_module_scale.py), [caption and boundary notes](module_scale/reactor_module_scale.caption.txt) | reads the two synthesis tables |
 | **Methods**: how the evidence was found and checked | | extraction rules: [reforming](literature_reforming/workflow.md), [CO2](literature_co2_splitting/workflow.md), [power supplies](power_systems/workflow.md); search and selection: [reforming](literature_reforming/logs/search_and_selection_log.md), [CO2](literature_co2_splitting/logs/search_and_selection_log.md) | AI cross-checks: [reforming](literature_reforming/logs/cross_check_log.md), [CO2](literature_co2_splitting/logs/cross_check_log.md), [power supplies](power_systems/logs/cross_check_log.md); [human checks](human_checks/) |
 
@@ -44,8 +44,8 @@ Each supply technology (DC rectifier, kHz inverter, RF generator, 915 MHz or 2.4
 
 | Folder | Contents |
 |---|---|
-| [literature_reforming/](literature_reforming/) | Methane reforming: [objectives](literature_reforming/literature_review_objectives.md), [search strategy](literature_reforming/literature_search_strategy.md), [extraction workflow](literature_reforming/workflow.md), [logs](literature_reforming/logs/) (processing, search and selection, cross-check), [0_synthesis/](literature_reforming/0_synthesis/) (synthesis table, LaTeX table, scripts, figures) and one folder per study |
-| [literature_co2_splitting/](literature_co2_splitting/) | CO2 splitting, same layout ([0_synthesis/](literature_co2_splitting/0_synthesis/) also holds the PEM + RWGS benchmark) |
+| [literature_reforming/](literature_reforming/) | Methane reforming ([topic page and study list](literature_reforming/README.md)): [objectives](literature_reforming/literature_review_objectives.md), [search strategy](literature_reforming/literature_search_strategy.md), [extraction workflow](literature_reforming/workflow.md), [logs](literature_reforming/logs/) (processing, search and selection, cross-check), [0_synthesis/](literature_reforming/0_synthesis/) (synthesis table, LaTeX table, scripts, figures) and one folder per study |
+| [literature_co2_splitting/](literature_co2_splitting/) | CO2 splitting, same layout ([topic page and study list](literature_co2_splitting/README.md)) ([0_synthesis/](literature_co2_splitting/0_synthesis/) also holds the PEM + RWGS benchmark) |
 | [power_systems/](power_systems/) | Industrial power-supply data, mainly manufacturer, patent and tender sources with peer-reviewed support: [results/](power_systems/results/) (source register, value records, supply classes, discharge-to-supply map, scripts, figures), [logs/](power_systems/logs/), [notes/](power_systems/notes/) (scale-up assessment, supply maturity, reactor matching); see its [README](power_systems/README.md) |
 | [module_scale/](module_scale/) | Largest single-module power per reactor type (Fig. 5) |
 | [human_checks/](human_checks/) | Author checks against the sources ([summary](human_checks/summary.csv)) and the one error found ([findings](human_checks/findings.csv)) |
@@ -89,38 +89,15 @@ The synthesis builds read the supply-class efficiencies from `power_systems/resu
 
 ## Sources
 
-| ID | Source | Topic / route | Activation | Role | Human check |
-|---|---|---|---|---|---|
-| SRC001 | Wismann et al. 2019, Science | SMR | Joule heating (lab) | context (not plotted) | none |
-| SRC002 | Geng et al. 2022, Appl. Catal. A | SMR | DBD + Ni catalyst | plasma | partial (feed) |
-| SRC003 | Lewis et al. 2022, NETL report | SMR | fired | benchmark (design) | headline |
-| SRC004 | Collodi et al. 2017, IEAGHG report | SMR | fired | benchmark (design) | none |
-| SRC005 | From et al. 2024, Chem. Eng. J. | mixed (biogas) | Joule heating (pilot) | benchmark | none |
-| SRC006 | From et al. 2025, Chem. Eng. J. | mixed (biogas) | Joule heating (pilot) | benchmark (durability) | none |
-| SRC007 | Hrabovsky et al. 2018, Plasma Chem. Plasma Process. | SMR, mixed | DC arc torch, ~120 kW | plasma | headline |
-| SRC008 | Akande and Lee 2022, Int. J. Hydrogen Energy | SMR | microwave torch, 915 MHz, 15-50 kW | plasma | headline |
-| SRC009 | Song et al. 2020, Curr. Appl. Phys. | DRM | RF ICP torch, 22-27 kW | plasma | headline |
-| SRC010 | Hrycak et al. 2023, Sci. Rep. | SMR, mixed | microwave, 915 MHz, 6.5 kW | plasma | headline |
-| SRC011 | Kelly et al. 2023, J. CO2 Util. | DRM | microwave, 2.45 GHz, 1 kW | plasma | headline |
-| SRC012 | Zhu et al. 2019, Catal. Today | SMR | gliding arc + Ni catalyst, 0.25 kW | plasma | headline |
-| SRC013 | Andersen et al. 2020, Chem. Eng. J. | DRM | packed-bed DBD, 45 W | plasma | none |
-| SRC014 | Kwon et al. 2023, J. CO2 Util. | DRM | rotating gliding arc, 1.7 kW | plasma | none |
-| SRC015 | Wanten et al. 2022, J. CO2 Util. | DRM | confined DC glow, 0.15 kW | plasma | headline |
-| SRC027 | Kaufmann et al. 2026, J. CO2 Util. | DRM | rotating DC glow-to-arc, 0.5-1.4 kW | plasma | headline |
-| SRC016 | Kiefer et al. 2024, Chem. Eng. J. | CO2 splitting | microwave, 2.45 GHz, 2.7 kW (wall metered) | plasma | headline |
-| SRC017 | Hecimovic et al. 2023, J. CO2 Util. | CO2 splitting | microwave, 2.45 GHz (same torch as SRC016) | plasma | none |
-| SRC018 | Bongers et al. 2017, Plasma Process. Polym. | CO2 splitting | microwave, 915 MHz, 3-10 kW | plasma | headline |
-| SRC019 | Girard-Sahun et al. 2022, Chem. Eng. J. | CO2 splitting | AC gliding arc + carbon bed | plasma | headline |
-| SRC020 | O'Modhrain et al. 2024, ACS Eng. Au | CO2 splitting | five DC gliding arcs, 7.1 kW | plasma | headline |
-| SRC021 | Bryssinck et al. 2025, React. Chem. Eng. | CO2 splitting | seven DC gliding arcs + carbon bed, 8 kW | plasma | headline |
-| SRC022 | Renninger et al. 2022, J. CO2 Util. | CO2 splitting | DC glow-to-arc, 0.16 kW | plasma | headline |
-| SRC023 | Yong et al. 2023, Plasma Sources Sci. Technol. | CO2 splitting | nanosecond pulsed (batch) | plasma | none |
-| SRC024 | Van Laer and Bogaerts 2015, Energy Technol. | CO2 splitting | packed-bed DBD | plasma | none |
-| SRC028 | Kim et al. 2014, Plasma Chem. Plasma Process. | CO2 splitting | three-phase AC gliding arc, 0.6 kW | plasma | partial |
-| SRC025 | Küngas 2020, J. Electrochem. Soc. | CO2 splitting | SOEC stack | benchmark | none |
-| SRC026 | Hecimovic et al. 2024, J. CO2 Util. | CO2 splitting | SOEC system (design) vs microwave plasma | benchmark | headline |
+The studies are listed, with links to their records and human-check status, on the topic pages:
 
-"Headline" means the operating points used in the manuscript were checked against the source; "partial" means selected records only. Details are in `human_checks/summary.csv` and in each extraction. For the power-supply values (`power_systems/`), the headline values (adopted efficiency ranges and figure extremes) have a human check; the remaining values are AI-checked.
+| Topic | Sources | Page |
+|---|---|---|
+| Methane reforming | 11 plasma studies, 5 benchmark sources | [literature_reforming/README.md](literature_reforming/README.md) |
+| CO2 splitting | 10 plasma studies, 2 SOEC sources | [literature_co2_splitting/README.md](literature_co2_splitting/README.md) |
+| Power supplies | 51 supply sources, 208 values | [power_systems/README.md](power_systems/README.md) and [source_register.csv](power_systems/results/source_register.csv) |
+
+For the power-supply values, the values behind each adopted efficiency range and the extreme points in Fig. 2 have a human check (status `human_verified` in `supply_values.csv`); the remaining values are AI-checked.
 
 ## Licence
 
