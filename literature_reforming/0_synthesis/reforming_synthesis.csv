@@ -17,6 +17,8 @@ Song 2020 OP009,SRC009,DRM,RF ICP torch 400 kHz,K2@400kHz,1.34,1:1:0,NR,27,RF ge
 Song 2020 OP010,SRC009,DRM,RF ICP torch 400 kHz,K2@400kHz,0.89,1:1.5:0,NR,22,RF generator,none,98.0,88.7,1479,1510,1510,1573,1659,NR,M,M,,SRC009-E041,
 Kelly 2023 OP004,SRC011,DRM,MW 2.45 GHz,M2,0.187,1:1.22:0,~404 exhaust,1.0,absorbed MW,none,55.2,45.8,321,581,581,807,922,~0.25 h,H,H,yes,SRC011-E041,
 Kelly 2023 OP001,SRC011,DRM,MW 2.45 GHz,M2,0.125,1:2.33:0,~453 exhaust,1.0,absorbed MW,none,66.5,49.4,481,723,723,1004,1148,~0.25 h,H,H,,SRC011-E041,
+Sun 2021 OP001,SRC029,DRM,MW 2.45 GHz,M2,0.223,1:1:0,~835 TC 0.15 m,2.0,forward MW,none,96.4,90.7,538,558,558,775,886,NR,M,L,yes,"SRC029-E011, E041, E042","forward power, tuned (reflected NR); carbon balance forced; 22.414 L/mol"
+Sun 2021 OP004,SRC029,DRM,MW 2.45 GHz,M2,0.558,1:1:0,~570 TC 0.15 m,2.0,forward MW,none,41.3,30.6,215,521,521,724,827,NR,M,L,,"SRC029-E014, E041, E042",
 Kwon 2023 OP003,SRC014,DRM,AC rotating GA + quench,K1,0.268,1:1:0 (+50% N2),~370 TC1,1.668,discharge,none,50.5,40.3,374,740,740,804,822,~0.2 h,H,H,yes,SRC014-E042,author efficiency 53.2%
 Kwon 2023 OP002,SRC014,DRM,AC rotating GA + quench,K1,0.223,1:1.4:0 (+50% N2),~360 TC1,1.672,discharge,none,51.1,40.2,450,880,880,957,978,~0.2 h,H,H,,SRC014-E042,author efficiency 55.3%
 Wanten 2022 OP006,SRC015,DRM,DC confined glow,D1,0.0146,1:1.86:0,NR,0.145,plasma,none,~73.5,~54.8,598,813,813,838,884,NR,H,M,yes,SRC015-E042,300 kOhm lab ballast excluded (plasma 28-39% of supply output)

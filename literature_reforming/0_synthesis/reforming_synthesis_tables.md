@@ -24,6 +24,7 @@ Geng 2022 OP002      | DBD + Ni cat.            | K1    | 0.001         | 1:0:4.
 Source / OP         | Activation              | Class | CH4 (mol/min) | CH4:CO2:H2O     | P (kW) | Boundary     | X_CH4 (%) | X_CO2 (%) | SEI_CH4 | EC_CH4 | EC ind.   | Duration    | Conf.
 Song 2020 OP013     | RF ICP torch 400 kHz    | K2    | 1.61          | 1:0.83:0        | 22     | RF generator | 79.3      | 87.1      | 822     | 1036   | 1079-1138 | NR          | M/M
 Kelly 2023 OP004    | MW 2.45 GHz             | M2    | 0.187         | 1:1.22:0        | 1      | absorbed MW  | 55.2      | 45.8      | 321     | 581    | 807-922   | ~0.25 h     | H/H
+Sun 2021 OP001      | MW 2.45 GHz             | M2    | 0.223         | 1:1:0           | 2      | forward MW   | 96.4      | 90.7      | 538     | 558    | 775-886   | NR          | M/L
 Kwon 2023 OP003     | AC rotating GA + quench | K1    | 0.268         | 1:1:0 (+50% N2) | 1.668  | discharge    | 50.5      | 40.3      | 374     | 740    | 804-822   | ~0.2 h      | H/H
 Wanten 2022 OP006   | DC confined glow        | D1    | 0.015         | 1:1.86:0        | 0.145  | plasma       | ~73.5     | ~54.8     | 598     | 813    | 838-884   | NR          | H/M
 Kaufmann 2026 OP002 | DC rotating glow        | D1    | 0.134         | 1:1:0           | 1.43   | plasma       | ~66       | ~70       | 641     | 971    | 1001-1055 | 2-5 min run | M/M
@@ -68,7 +69,7 @@ Joule-heated benchmarks:
 [2] External heat is excluded from every EC_CH4: furnace (Geng), steam generation (Akande, Hrycak, Zhu, the From pilots) and feed preheat are not reported. These EC_CH4 are lower bounds on electricity per mol CH4; Hrabovsky's torch evaporates its own water, so arc power is its whole process heat.
 [3] Hrabovsky conversions are reviewer calculations from the Ar tracer; they match the authors' plotted points (cross-check XR007, for human check). Hrycak uses 24.25 L/mol (XR008).
 [4] Akande's reported H2 rate is impossible for the stated feed, and its reported 96.6% conversion conflicts with the corrigendum composition; the headline uses the carbon-based 83.1% from that composition (OP008, 62 lpm, 32 kW; no soot assumed), lower confidence.
-[5] Kwon feeds 50% N2; Hrycak and Akande add steam from a separate vaporizer. Unit scale: Hrabovsky ~90-120 kW, Akande 17-47 kW, Song 22-27 kW, Hrycak 4.5-6.5 kW, Kwon ~1.7 kW, Kaufmann 0.5-1.4 kW, Kelly 1 kW; Zhu, Wanten, Geng and Andersen are 15-250 W lab reactors.
+[5] Kwon feeds 50% N2; Hrycak and Akande add steam from a separate vaporizer. Unit scale: Hrabovsky ~90-120 kW, Akande 17-47 kW, Song 22-27 kW, Hrycak 4.5-6.5 kW, Kwon ~1.7 kW, Kaufmann 0.5-1.4 kW, Sun 2 kW, Kelly 1 kW; Zhu, Wanten, Geng and Andersen are 15-250 W lab reactors.
 
 ## 6. Reading the tables (reviewer summary, for the narrative)
 
@@ -79,7 +80,7 @@ Joule-heated benchmarks:
   impossible H2 rate), Song ~1080-1140 (22 kW) and Hrabovsky ~1200-1310 (120 kW, the only process-complete
   figure: the torch raises its own steam). Against fired SMR this is ~1-4x the absorbed heat and ~0.5-2.3x the
   fuel energy, but electricity against heat. Conversion 66-97% at these points; 94-99% costs ~1300-2400.
-- Lab-scale points (paper boundary): Zhu 490 (Ni catalyst, steam excluded), Kaufmann 971 (1.4 kW; 574 at 0.5 kW and 42%), Kelly 581,
+- Lab-scale points (paper boundary): Zhu 490 (Ni catalyst, steam excluded), Kaufmann 971 (1.4 kW; 574 at 0.5 kW and 42%), Sun 558 (2 kW, 96% conversion), Kelly 581,
   Kwon 740, Wanten 813, Geng 1120-1490
   (furnace excluded), Andersen ~8100 kJ/mol (DBD).
 - Joule heating converts at equilibrium (85-98%) and runs for 80-1535 h, but no paper gives power and feed at

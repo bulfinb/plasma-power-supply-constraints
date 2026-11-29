@@ -1,0 +1,72 @@
+Sun, Lee & Bak (2021) - dry reforming of methane in a 2 kW, 2.45 GHz atmospheric-pressure microwave plasma
+Source ID: SRC029. J. CO2 Util. 46, 101464. Published version. Experimental results (plus a reactor-network
+model, not used as evidence). No catalyst, no diluent.
+
+Scale: plasma scale 2 kW microwave power (forward power, tuned for full coupling; reflected power not
+reported). CO2:CH4 1:1, 10-25 slm total (CH4 0.22-0.56 mol/min at 22.414 L/mol). No external heating, so
+the microwave power is the only energy input reported; magnetron wall-plug efficiency not reported.
+
+Conversion: CH4 96.4% and CO2 90.7% at 10 slm, falling to 41.3% and 30.6% at 25 slm (text); 15 and 20 slm
+from Fig. 7. Outlet flows from a forced carbon balance; among measured gaseous products, H2 and CO
+carry 97% of the H and 96% of the C at 10 slm (selectivity, not closure); H2/CO ~1.
+Solid carbon deposits and water reported but not quantified.
+
+Energy (power basis = microwave power; no external heat): SEI 12.0-4.8 kJ/L (2.8-1.1 eV/molecule);
+SEI_CH4 538-215 kJ/mol; EC_CH4 558 kJ/mol CH4 converted at 96% conversion, ~480-521 at 41-74%.
+Author metric: energy efficiency (product LHV / (P + LHV of CH4 converted)) 71.3-66.5%, reproduced.
+
+Duration: not reported.
+
+Reporting quality: conversion/product results moderate confidence (consistent GC composition, but carbon
+balance forced and solid carbon unquantified); energy results lower confidence (forward microwave power,
+reflected power not reported, flow reference conditions inferred; BB 2026-11-29).
+
+Gaps: reflected power; slm reference conditions (22.414 L/mol reproduces the authors' efficiency); carbon
+deposits; time on stream.
+
+Traceability: manuscript.pdf pp. 2-6, Eqs. (4)-(6), Figs. 5-8; SRC029-E001-E017. Calculations C001-C003,
+E041-E043; outputs/calculations.py. Details: outputs/extraction.md and outputs/evidence.csv.
+
+Prepared 2026-11-29 by Claude (AI); ai_checked; human check: none.
+
+Comparison tables (experimental conditions)
+NR = not reported; NA = not applicable; ~ = approximate.
+
+1. Route, scale and conditions
+Source / OP    | Route | Reactor / activation / catalyst          | CH4 feed (mol/min) | CH4:CO2:H2O (other) | T (degC; loc.)  | p (bar) | Scale as reported
+Sun 2021 OP001 | DRM   | 27 mm quartz tube / 2.45 GHz MW / none [1] | 0.223 [2]        | 1:1:0               | ~835-485; TC [3] | ~1.01   | 10 slm; 2 kW
+Sun 2021 OP002 | DRM   | 27 mm quartz tube / 2.45 GHz MW / none [1] | 0.335 [2]        | 1:1:0               | NR              | ~1.01   | 15 slm; 2 kW
+Sun 2021 OP003 | DRM   | 27 mm quartz tube / 2.45 GHz MW / none [1] | 0.446 [2]        | 1:1:0               | NR              | ~1.01   | 20 slm; 2 kW
+Sun 2021 OP004 | DRM   | 27 mm quartz tube / 2.45 GHz MW / none [1] | 0.558 [2]        | 1:1:0               | ~570-375; TC [3] | ~1.01   | 25 slm; 2 kW
+[1] Surfaguide microwave plasma, swirl injection, electrodeless. SRC029-E002, E004.
+[2] slm reference conditions not stated; 22.414 L/mol reproduces the authors' efficiency (C003).
+    SRC029-E003.
+[3] Centreline thermocouple 0.15-0.39 m downstream (1108-760 K and 842-649 K). SRC029-E007.
+
+2. Mass balance
+Source / OP    | X_CH4 (%) | X_CO2 (%) | Products (value; units/basis)               | Balance closure  | Duration (h; basis) | Conv. conf.
+Sun 2021 OP001 | 96.4      | 90.7      | H2, CO ~0.475 each (dry mol frac.); H2/CO ~1 | C forced [4]    | NR                  | moderate
+Sun 2021 OP002 | ~74 [5]   | ~59 [5]   | H2 ~0.41, CO ~0.37 (dry)                     | C forced [4]    | NR                  | moderate
+Sun 2021 OP003 | ~56 [5]   | ~42 [5]   | H2 ~0.34, CO ~0.29 (dry)                     | C forced [4]    | NR                  | moderate
+Sun 2021 OP004 | 41.3      | 30.6      | H2 0.28, CO 0.22 (dry); H2/CO 1.27           | C forced [4]    | NR                  | moderate
+[4] Outlet flows from a forced carbon balance; solid carbon and water not quantified. SRC029-E010, E016.
+[5] Read from Fig. 7a (+/-2 points). SRC029-E012, E013.
+
+3. Energy
+Source / OP    | P (W; boundary)     | External heat | SEI (as reported) | SEI_CH4 (kJ/mol) | EC_CH4 (kJ/mol) | Author efficiency (def.) | Energy conf.
+Sun 2021 OP001 | 2000; MW forward [6] | no           | NR (12.0 kJ/L)    | 538              | 558             | 71.3% [7]                | lower
+Sun 2021 OP002 | 2000; MW forward [6] | no           | NR (8.0 kJ/L)     | 359              | ~485            | ~69.5% [7]               | lower
+Sun 2021 OP003 | 2000; MW forward [6] | no           | NR (6.0 kJ/L)     | 269              | ~480            | ~67.5% [7]               | lower
+Sun 2021 OP004 | 2000; MW forward [6] | no           | NR (4.8 kJ/L)     | 215              | 521             | 66.5% [7]                | lower
+[6] Forward microwave power, tuned for full coupling; reflected power not reported. EC_CH4 on the
+    microwave-power basis; +9% at 24.45 L/mol. SRC029-E002, E003; C001, C002 (E041, E042).
+[7] (LHV H2 + LHV CO out) / (P + LHV of CH4 converted), Eq. (6); reproduced (C003, E043).
+
+4. Plasma parameters (plasma-on rows only)
+Source / OP    | Discharge / regime               | Supply / frequency     | Voltage | P_plasma (W; method)   | Gas T (K; method)      | Other diagnostics
+Sun 2021 OP001 | MW Surfaguide, nearly thermal    | magnetron / 2.45 GHz   | NA      | 2000; forward, tuned   | 5900; OES C2 Swan [8]  | thermocouple; model
+Sun 2021 OP002 | MW Surfaguide, nearly thermal    | magnetron / 2.45 GHz   | NA      | 2000; forward, tuned   | NR (5000-5900 range)   | thermocouple; model
+Sun 2021 OP003 | MW Surfaguide, nearly thermal    | magnetron / 2.45 GHz   | NA      | 2000; forward, tuned   | NR (5000-5900 range)   | thermocouple; model
+Sun 2021 OP004 | MW Surfaguide, nearly thermal    | magnetron / 2.45 GHz   | NA      | 2000; forward, tuned   | 5000; OES C2 Swan [8]  | thermocouple; model
+[8] Plasma core, line of sight at the Surfaguide centre; part of the flow bypasses the plasma (authors'
+    interpretation). SRC029-E008, E017.

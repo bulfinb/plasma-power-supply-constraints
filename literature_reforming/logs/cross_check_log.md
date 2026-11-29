@@ -43,6 +43,7 @@ Actions without a name were decided by Claude; BB's decisions are marked (BB, da
 | SRC012 Zhu 2019 | 2026-11-20 | Codex desktop (version not recorded) | as above | 0.9 | manuscript and ESI |
 | SRC013 Andersen 2020 | 2026-11-20 | Codex desktop (version not recorded) | as above | 0.9 | manuscript and ESI. Not strictly blind: our extraction was the worked example until its outputs were removed for this run |
 | SRC027 Kaufmann 2026 | 2026-11-26 | Codex desktop (version not recorded) | GPT-6.1 Sol (user specified) | 0.9 | manuscript (no ESI); DRM runs only; GPT saw Wanten SRC015 outputs as context, not our SRC027 files |
+| SRC029 Sun 2021 | 2026-11-29 | Codex desktop (version not recorded) | GPT-6.1 Sol (user specified) | 0.9 | manuscript (no ESI); GPT saw the Kelly SRC011 outputs as context, not our Sun extraction |
 
 ## Summary by paper
 
@@ -98,6 +99,10 @@ Actions without a name were decided by Claude; BB's decisions are marked (BB, da
 | XR013 | 2026-11-26 | SRC027 operating points | three points (50/50 low, 50/50 top, 60/40 top) | adds the 60/40 low group (SEI_supply ~6.5 kJ/L, X_CH4 ~43%, S_C,CO ~95%, EC_CH4 847 supply) | consistent with Fig. 13b | kept ours (noted) |
 | XR014 | 2026-11-26 | SRC027 bar readings | X_CO2 ~38.5% (50/50 low); X_CH4 ~52.5% (60/40 top) | ~38%; ~52% (EC_CH4 1325 vs 1313) | within the +-1 point reading precision both state | kept ours |
 | XR015 | 2026-11-26 | SRC027 appraisal | Q1 yes, Q4 partly, Q6 NA, Q8 no, Q9 yes | Q1 partly, Q4 no, Q6 no, Q8 partly, Q9 partly | Q4: S_C,CO is a selectivity, not a closure, and no C/H/O balance is reported, so GPT is right. Q6: no catalyst, so NA per workflow section 5. Q1, Q8, Q9 are judgement calls (both boundaries measured with probes; 2-5 min stated without a steady-state criterion; no external heat) | corrected Q4 to no; others kept ours |
+| XR016 | 2026-11-29 | SRC029 energy confidence | moderate | lower | Both note the forward/absorbed convention, the unstated slm reference and no uncertainty. Moderate matches Song (RF boundary unclear, M); the tuner was set for full coupling and 22.414 L/mol reproduces the authors' efficiency | corrected: lower (BB, 2026-11-29) |
+| XR017 | 2026-11-29 | SRC029 selectivities (E015) | 'H to H2 97.3 %, C to CO 95.6 %', read in SI_2 as 97 % of the hydrogen in H2 | selectivity among measured gaseous reformates only, not a converted-atom closure | Eqs. (2)-(3) exclude CH4 and CO2, and water and solid carbon are not measured, so GPT is right | corrected |
+| XR018 | 2026-11-29 | SRC029 temperature in tables | 1108 K (~835 degC) at 0.15 m | 760 K (~487 degC) at 0.39 m (outlet) | both are the reported thermocouple profile; 0.15 m matches the 15 cm exhaust temperature used for Kelly in Table 1 | kept ours |
+| XR019 | 2026-11-29 | SRC029 operating points | 10, 15, 20, 25 slm (15 and 20 slm from Fig. 7) | 10 and 25 slm only (text values) | the synthesis uses 10 slm (headline) and 25 slm only; the figure readings stay in the extraction, labelled approximate | kept ours |
 
 ## Closing summary (reforming, 2026-11-20)
 
@@ -128,3 +133,12 @@ Actions without a name were decided by Claude; BB's decisions are marked (BB, da
 - **Status:** ai_checked; human verification pending.
 
 Update 2026-11-29: the "human verification pending" status above was written at the time of the cross-check. BB's human checks were made afterwards (2026-11-20 to 2026-11-27) and are recorded in [human_checks/summary.csv](../../human_checks/summary.csv).
+
+## Addendum (SRC029 Sun 2021, 2026-11-29)
+
+- **Agreed:** every headline value: 2 kW, 1:1 feed, 10-25 slm; X_CH4/X_CO2 96.4/90.7 % and 41.3/30.6 %; SEI_CH4 538 and 215, EC_CH4 558 and 521 kJ/mol at 22.414 L/mol (+9 % at 25 degC); author efficiency 71.3 and 66.5 %; forced carbon balance; core OES 5900-5000 K.
+- **Differences logged:** XR016-XR019.
+- **Corrections to our extraction:** one wording correction (XR017) and the energy confidence (XR016, BB); no values change.
+- **BB decision:** energy confidence lowered to lower (XR016, 2026-11-29).
+- **Status:** ai_checked; no human check yet.
+

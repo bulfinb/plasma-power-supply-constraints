@@ -1,6 +1,6 @@
 # Plasma CO2 splitting shortlist, round 1
 
-> Historical working list. The downloads and open points below were resolved: BB approved the nine on 2026-11-11 and added Kim et al. (2014) on 2026-11-26; Wang et al. (2012) was not checked or included. The final selection is in [search_and_selection_log.md](search_and_selection_log.md).
+> Historical working list. The downloads and open points below were resolved: BB approved the nine on 2026-11-11 and added Kim et al. (2014) on 2026-11-26; Wang et al. (2012) was read on 2026-11-29 and excluded (no energy efficiency reported; see search_and_selection_log.md, CR021). The final selection is in [search_and_selection_log.md](search_and_selection_log.md).
 
 Prepared 2026-11-11 by Claude (AI). Candidates for the 5-10 exemplary studies ([literature_review_objectives.md](../literature_review_objectives.md), "Review approach"). Searches CS001-CS018 and the record list are in [search_and_selection_log.md](search_and_selection_log.md).
 

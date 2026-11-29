@@ -13,7 +13,7 @@
 
 ## Role in the review
 
-Included to represent the DBD class (objectives: span plasma types), not as a scale-up candidate. The Wang et al. (2012) packed-DBD claim (record CR021) remains unchecked.
+Included to represent the DBD class (objectives: span plasma types), not as a scale-up candidate. The Wang et al. (2012) DBD claim (record CR021) was checked on 2026-11-29 and the paper excluded: it reports conversion per watt, not an energy efficiency (search_and_selection_log.md).
 
 ## Electricity supply
 
