@@ -11,7 +11,7 @@
 - Extractor / date: Claude (AI), 2026-11-29.
 - Coverage: the reforming experiments (Section 2.4, Section 3, Figs. 6-8) and the correction; OES of the pure CO2 plasma and the catalyst characterisation noted only where relevant. Table 1 (literature comparison) not extracted.
 - Reviewer / date / checks: Claude (AI), 2026-11-29. All quoted records checked against the PDF text on the stated page; conversions, balances, the authors' efficiencies and mass rates recalculated from the reported flows (C001-C005).
-- Review status: ai_checked. Human check: none.
+- Review status: ai_checked. Partial human check by BB, 2026-11-29: headline OP002 (E003: 3 kW, reflected < 1 %; E004: 15 + 15 L/min; E009: outlet flows; E010: X_CH4 81.2 %, X_CO2 69.3 %) confirmed; catalyst temperature from the corrected Fig. 3b agreed as likely more accurate than the text (E006); no changes (human_checks/summary.csv). Other records: no human check.
 - Selection: record R019 in [search_and_selection_log.md](../../logs/search_and_selection_log.md), found through Kelly et al. 2023 (SRC011), Table 1.
 
 ## Electricity supply

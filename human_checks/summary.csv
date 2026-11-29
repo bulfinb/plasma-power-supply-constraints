@@ -50,3 +50,5 @@ PW009,2026-11-27,BB,"partial: Fig. 2 point PW009-V02 (MTX100 100 kW generator)",
 PW012,2026-11-27,BB,"partial: Fig. 2 point PW012-V02 (EvoMag 75 / 100 kW)",1,3,0,0,NR,human_verified (V02)
 PW017,2026-11-27,BB,"partial: Fig. 2 point PW017-V02 (CWM-100 CW output 100 kW)",1,2,0,0,NR,human_verified (V02)
 R015,2026-11-29,BB,"partial: demonstrated scale only, Chun, Hong & Choi 2017 (J. CO2 Util. 19, 221-229): 6 kW absorbed microwave power, 30 L/min CO2/CH4 1:1, confirmed by BB from the abstract and the figures; source excluded and not extracted (oxygen balance 114-129 %, confirmed by GPT cross-check)",1,1,0,0,NR,excluded; scale confirmed
+SRC029,2026-11-29,BB,"partial: headline OP001 used in Fig. 3 (E003: 2 kW, 10 slm, CO2:CH4 1:1; E011: X_CH4 96.4%, X_CO2 90.7%); no changes",2,20,0,0,NR,ai_checked (OP001 confirmed)
+SRC030,2026-11-29,BB,"partial: headline OP002 used in Fig. 3 (E003: 3 kW, reflected < 1%; E004: CO2 15 + CH4 15 L/min; E009: outlet flows; E010: X_CH4 81.2%, X_CO2 69.3%); catalyst temperature from the corrected Fig. 3b agreed as likely more accurate than the text (E006); no changes",5,18,0,0,NR,ai_checked (OP002 confirmed)

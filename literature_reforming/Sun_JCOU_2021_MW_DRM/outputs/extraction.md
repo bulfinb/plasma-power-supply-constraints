@@ -9,7 +9,7 @@
 - Extractor / date: Claude (AI), 2026-11-29.
 - Coverage: experiments (Sections 2-3, Figs. 2-8). Conversions and efficiencies from the text at 10 and 25 slm; 15 and 20 slm read from Fig. 7. The reactor-network model (Sections 4-5) is modelling and is used only as the authors' interpretation.
 - Reviewer / date / checks: Claude (AI), 2026-11-29. All quoted records checked against the PDF text on the stated page; conversions and the authors' energy efficiency reproduced from the Fig. 5 composition (C003).
-- Review status: ai_checked. Human check: none.
+- Review status: ai_checked. Partial human check by BB, 2026-11-29: headline OP001 (E003: 2 kW, 10 slm, 1:1; E011: X_CH4 96.4 %, X_CO2 90.7 %) confirmed; no changes (human_checks/summary.csv). Other records: no human check.
 - Selection: record R018 in [search_and_selection_log.md](../../logs/search_and_selection_log.md), found through Kelly et al. 2023 (SRC011), Table 1.
 
 ## Electricity supply

@@ -26,7 +26,8 @@ Gaps: flow reference conditions; hydrogen balance; time on stream.
 Traceability: manuscript.pdf pp. 1-16 and correction.pdf p. 1; SRC030-E001-E015. Calculations
 C001-C005, E041-E043; outputs/calculations.py. Details: outputs/extraction.md and outputs/evidence.csv.
 
-Prepared 2026-11-29 by Claude (AI); ai_checked; human check: none.
+Prepared 2026-11-29 by Claude (AI); ai_checked; OP002 human checked by BB 2026-11-29 (power, feed,
+flows and conversions confirmed; figure temperature agreed; no changes); other rows: no human check.
 
 Comparison tables (experimental conditions)
 NR = not reported; NA = not applicable; ~ = approximate.
