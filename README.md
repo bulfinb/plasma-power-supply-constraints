@@ -10,6 +10,18 @@ Evidence base for an analysis of plasma reactors for two strongly endothermic ga
 | CO2 splitting | CO2 -> CO + 1/2 O2, +283 kJ/mol | Solid oxide electrolysis (SOEC) | [literature_co2_splitting/](literature_co2_splitting/) | 10 plasma studies, 2 SOEC sources |
 | Power supplies | - | Industrial supplies by technology class | [power_systems/](power_systems/) | 51 supply sources, 208 values |
 
+## Guide to the paper
+
+| If you are reading | Figure and data | Assumptions and records | Sources |
+|---|---|---|---|
+| **Fig. 2, SI 1**: power supplies | [figure](power_systems/results/figures/manuscript_figure.png), [plotting script](power_systems/results/plot_manuscript_figure.py) | [supply classes](power_systems/results/supply_classes.csv) (efficiency ranges and the values behind them), [value records](power_systems/results/supply_values.csv) | [source register](power_systems/results/source_register.csv), [folder guide](power_systems/README.md) |
+| **Fig. 3, Table 1, SI 2**: methane reforming | [figure](literature_reforming/0_synthesis/figures/manuscript_figure.png), [synthesis table](literature_reforming/0_synthesis/reforming_synthesis.csv), [readable tables](literature_reforming/0_synthesis/reforming_synthesis_tables.md) | [build script](literature_reforming/0_synthesis/build_synthesis.py), [wall-basis estimates](power_systems/results/scaleup_wall_basis.csv) | one folder per study in [literature_reforming/](literature_reforming/); list [below](#sources) |
+| **Fig. 4, Table 2, SI 3**: CO2 splitting | [figure](literature_co2_splitting/0_synthesis/figures/manuscript_figure.png), [synthesis table](literature_co2_splitting/0_synthesis/co2_synthesis.csv), [readable tables](literature_co2_splitting/0_synthesis/co2_synthesis_tables.md), [efficiency view](literature_co2_splitting/0_synthesis/figures/co2_x_vs_eta_lhv.png) | [build script](literature_co2_splitting/0_synthesis/build_synthesis.py), [PEM + RWGS benchmark](literature_co2_splitting/0_synthesis/rwgs_benchmark.py) ([result](literature_co2_splitting/0_synthesis/rwgs_benchmark.csv)) | one folder per study in [literature_co2_splitting/](literature_co2_splitting/); list [below](#sources) |
+| **Fig. 5**: reactor module scale | [figure](module_scale/figures/reactor_module_scale.png), [bar data with evidence](module_scale/reactor_module_scale.csv) | [plotting script](module_scale/plot_reactor_module_scale.py), [caption and boundary notes](module_scale/reactor_module_scale.caption.txt) | reads the two synthesis tables |
+| **Methods**: how the evidence was found and checked | | extraction rules: [reforming](literature_reforming/workflow.md), [CO2](literature_co2_splitting/workflow.md), [power supplies](power_systems/workflow.md); search and selection: [reforming](literature_reforming/logs/search_and_selection_log.md), [CO2](literature_co2_splitting/logs/search_and_selection_log.md) | AI cross-checks: [reforming](literature_reforming/logs/cross_check_log.md), [CO2](literature_co2_splitting/logs/cross_check_log.md), [power supplies](power_systems/logs/cross_check_log.md); [human checks](human_checks/) |
+
+Fig. 1 is a schematic and has no data.
+
 ## The angle of this analysis
 
 Plasma studies usually report energy at the discharge, measured with laboratory supplies and with no heat recovery. This analysis first puts the demonstrated results on a common basis (conversion against electricity per mole of methane converted, or per Nm3 of CO), then asks a scale-up question:
@@ -18,37 +30,25 @@ Plasma studies usually report energy at the discharge, measured with laboratory 
 
 Each supply technology (DC rectifier, kHz inverter, RF generator, 915 MHz or 2.45 GHz microwave source, pulsed supply) comes in a limited range of unit powers, with a characteristic wall-plug efficiency, cost and lifetime. Applying these to the reactor results shows how much electricity is lost before it reaches the plasma, and which combinations of plasma type, frequency and scale are realistic. Heat integration (steam raising, product heat, quenching) and product separation are the other terms that separate a laboratory result from a process; they are discussed but mostly not reported in the sources.
 
-## Repository structure
+## Repository layout
 
-```text
-README.md                          this file
-human_checks/
-  summary.csv                      one row per human check (source, scope, records checked, findings)
-  findings.csv                     one row per error found in a human check (one so far, HC001)
-literature_reforming/              methane reforming
-  literature_review_objectives.md  aims, scope, metrics
-  literature_search_strategy.md    search terms, eligibility, screening
-  workflow.md, _source_template.md extraction protocol and template
-  logs/                            processing log (tools, models, human checks), search and selection log,
-                                   independent cross-check log, shortlists
-  0_synthesis/                     reforming_synthesis.csv, tables, build and plot scripts; figures/ holds the figures
-  <FirstAuthor_Journal_Year_Topic>/
-    short_summary.txt              headline results and standard comparison tables
-    outputs/extraction.md          full extraction, reporting quality, gaps, calculations
-    outputs/evidence.csv           every value used, with document, page, locator and quote
-    outputs/calculations.py        reviewer calculations (reproduces the values in extraction.md)
-literature_co2_splitting/          CO2 splitting, same layout (co2_synthesis.csv in 0_synthesis/)
-module_scale/                      largest single-module power per reactor type (manuscript Fig. 5):
-                                   plot_reactor_module_scale.py, reactor_module_scale.csv (bars with evidence), caption, figures/
-power_systems/                     industrial power-supply data (mainly manufacturer and patent sources)
-  README.md, workflow.md           folder guide and extraction rules
-  results/                         source_register.csv, supply_values.csv, supply_classes.csv,
-                                   discharge_supply_map.csv and the scripts; figures/ holds the figures
-  logs/                            processing and cross-check logs
-  notes/                           scale-up assessment, supply maturity, reactor matching, related literature, to-do lists
-literature_reviews/
-  reviews_shortlist.md             review papers used to locate studies and conventions (not extracted)
-```
+| Folder | Contents |
+|---|---|
+| [literature_reforming/](literature_reforming/) | Methane reforming: [objectives](literature_reforming/literature_review_objectives.md), [search strategy](literature_reforming/literature_search_strategy.md), [extraction workflow](literature_reforming/workflow.md), [logs](literature_reforming/logs/) (processing, search and selection, cross-check), [0_synthesis/](literature_reforming/0_synthesis/) (synthesis table, LaTeX table, scripts, figures) and one folder per study |
+| [literature_co2_splitting/](literature_co2_splitting/) | CO2 splitting, same layout ([0_synthesis/](literature_co2_splitting/0_synthesis/) also holds the PEM + RWGS benchmark) |
+| [power_systems/](power_systems/) | Industrial power-supply data, mainly manufacturer, patent and tender sources with peer-reviewed support: [results/](power_systems/results/) (source register, value records, supply classes, discharge-to-supply map, scripts, figures), [logs/](power_systems/logs/), [notes/](power_systems/notes/) (scale-up assessment, supply maturity, reactor matching); see its [README](power_systems/README.md) |
+| [module_scale/](module_scale/) | Largest single-module power per reactor type (Fig. 5) |
+| [human_checks/](human_checks/) | Author checks against the sources ([summary](human_checks/summary.csv)) and the one error found ([findings](human_checks/findings.csv)) |
+| [literature_reviews/](literature_reviews/) | [Review papers](literature_reviews/reviews_shortlist.md) used to locate studies and conventions (not extracted) |
+
+Each study folder (for example [Kiefer_CEJ_2024_MW_CO2](literature_co2_splitting/Kiefer_CEJ_2024_MW_CO2/)) holds the same four records:
+
+| File | Contents |
+|---|---|
+| `short_summary.txt` | Headline results and the standard comparison tables |
+| `outputs/extraction.md` | Citation, full extraction, reporting quality, gaps, calculations and check status |
+| `outputs/evidence.csv` | Every value used, with document, page, locator and quote |
+| `outputs/calculations.py` | Reviewer calculations, reproducing the values in `extraction.md` (all studies except the Wismann 2019 context source) |
 
 Source documents (PDFs) and local copies of web sources are not distributed. Each `extraction.md` and `power_systems/results/source_register.csv` records SHA-256 hashes so that readers can confirm they hold the same versions.
 
