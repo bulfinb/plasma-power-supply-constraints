@@ -40,7 +40,7 @@ def R(key, sid, route, cls, p, P_kw, boundary, x, ec_b, units="1", ec_wall=None,
 ROWS = [
     # --- microwave, 2.45 GHz (same torch: SRC016, SRC017) ---
     R("Kiefer 2024 OP001", "SRC016", "MW 2.45 GHz", "M2", "~1.01", 2.70, "absorbed", "34.4", (1135 / KWH_NM3,) * 2,
-      ec_wall=(19.6, 19.6), conv="moderate", energy="higher", dur="29 h at OP004", ev="SRC016-E011, E018, E044",
+      ec_wall=(19.6, 19.6), conv="moderate", energy="higher", dur="29 h at OP004", ev="SRC016-E011, E018, E019, E044",
       head=True, note="best measured wall-plug result in the set; no pump"),
     R("Kiefer 2024 OP002", "SRC016", "MW 2.45 GHz", "M2", "0.15", 2.70, "absorbed", "38.6", (1011 / KWH_NM3,) * 2,
       ec_wall=(19.6, 19.6), conv="moderate", energy="higher", ev="SRC016-E012, E044", note="wall incl. vacuum pump"),

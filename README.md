@@ -22,6 +22,16 @@ Evidence base for an analysis of plasma reactors for two strongly endothermic ga
 
 Fig. 1 is a schematic and has no data.
 
+### Worked example: one point in Fig. 4
+
+The 2.45 GHz microwave point of Kiefer et al. (2024), one of the few plasma results with electricity measured at the wall, can be followed back to the page of the paper:
+
+1. **Figure to synthesis.** In [`co2_synthesis.csv`](literature_co2_splitting/0_synthesis/co2_synthesis.csv?plain=1#L2), row `Kiefer 2024 OP001` gives 34.4 % conversion at 2.7 kW absorbed microwave power and 19.6 kWh/Nm3 CO measured at the wall, with evidence `SRC016-E011, E018, E019, E044`.
+2. **Synthesis to evidence.** In the study's [`evidence.csv`](literature_co2_splitting/Kiefer_CEJ_2024_MW_CO2/outputs/evidence.csv?plain=1#L20), `SRC016-E019` records the reported 19.6 kWh/Nm3 CO with its location (Section 4.3, Fig. 14, printed p. 10) and the quoted sentence; `SRC016-E018` (p. 8) gives the wall-plug efficiency of 17.9 % at that conversion. Both were checked by BB against the paper.
+3. **Evidence to calculation.** [`calculations.py`](literature_co2_splitting/Kiefer_CEJ_2024_MW_CO2/outputs/calculations.py) reproduces 19.6 kWh/Nm3 from the reported flow, absorbed power, conversion and efficiency (`SRC016-E046`), and the [extraction](literature_co2_splitting/Kiefer_CEJ_2024_MW_CO2/outputs/extraction.md) gives the DOI and the SHA-256 of the PDF used.
+
+The same path works for every plotted point: the `evidence` column of each synthesis table names the records, and each record names its page.
+
 ## The angle of this analysis
 
 Plasma studies usually report energy at the discharge, measured with laboratory supplies and with no heat recovery. This analysis first puts the demonstrated results on a common basis (conversion against electricity per mole of methane converted, or per Nm3 of CO), then asks a scale-up question:
