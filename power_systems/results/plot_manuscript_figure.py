@@ -1,7 +1,7 @@
 """Manuscript figure: supply unit power and efficiency against output frequency (no data values in this script).
 
 Writes figures/manuscript_figure.png/.svg/.pdf (caption text is drafted in the manuscript).
-A simplified version of supply_power_efficiency_frequency (plot_supply_values.py, kept for the SI):
+A simplified version of the SI 1 figure SI1_supply_power_efficiency_frequency (plot_supply_values.py):
 - (a) unit power only: rated or family-maximum output of one supply unit. Installed systems, average power of
   pulsed transmitters, single devices and laboratory units are left out (installation sizes go in the caption).
 - (b) published efficiencies only, labelled by class. The adopted class ranges are not drawn: they are in the

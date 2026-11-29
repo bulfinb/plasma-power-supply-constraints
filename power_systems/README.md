@@ -17,7 +17,7 @@ Top level: README and workflow. `results/` holds the data tables, the scripts an
 | [notes/scaleup_assessment.md](notes/scaleup_assessment.md) | Efficiency chain, class table, indicative wall-basis EC_CH4 for the reforming sources |
 | [notes/supply_maturity_niche.md](notes/supply_maturity_niche.md) | Are plasma supplies a "niche product"? Maturity, physical limits, capital cost |
 | [notes/reactor_matching.md](notes/reactor_matching.md) | Voltage, impedance and matching between supply and reactor (illustrative calculations) |
-| [results/](results/) (scripts) | `plot_supply_values.py` (cost per kW; power and efficiency vs frequency; cost vs unit size; class map), `plot_manuscript_figure.py`, `plot_icp_frequency_scale.py` (ICP torch frequency against diameter and power), `scaleup_wall_basis.py` (writes `scaleup_wall_basis.csv`, the wall-basis EC_CH4 table), `requirements.txt` |
+| [results/](results/) (scripts) | `plot_manuscript_figure.py` (Fig. 2), `plot_supply_values.py` (SI 1: power and efficiency against frequency), `plot_icp_frequency_scale.py` (SI 1: ICP torch frequency against diameter and power), `scaleup_wall_basis.py` (writes `scaleup_wall_basis.csv`, the wall-basis EC_CH4 table), `requirements.txt` |
 | [results/figures/](results/figures/) | Figures produced by the scripts |
 | [notes/relevance_review_2026-11-23.md](notes/relevance_review_2026-11-23.md) | Relevance review that led to the 16 dropped sources |
 | [notes/BB_search.txt](notes/BB_search.txt) | Sources that need manual retrieval |

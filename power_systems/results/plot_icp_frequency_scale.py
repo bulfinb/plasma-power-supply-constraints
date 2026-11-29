@@ -8,7 +8,8 @@ All numbers come from supply_values.csv by value ID. Constants:
   Coupling band r/delta from PW055-V02 (optimum 1.5-4.0); r/delta < 1: coupling "drops rather drastically" (same quote).
 The band is f = (r/delta)^2 / (pi MU0 SIGMA r^2) with r = D/2. It is indicative: sigma depends on gas and temperature.
 
-Run from power_systems/: <python with matplotlib> figures/plot_icp_frequency_scale.py
+Writes figures/SI1_icp_frequency_scale.png/.pdf.
+Run from power_systems/results/: python3 plot_icp_frequency_scale.py
 """
 import csv
 import math
@@ -153,15 +154,8 @@ ax2.set_ylim(0.3, 3e3)
 ax2.set_xlabel("Operating frequency (Hz, log)")
 ax2.set_ylabel("Torch or generator power (kW, log)")
 ax2.grid(which="major", color=GRID, lw=0.8)
-foot = fig.text(0.0, 0.015, "Band in (a): r/δ = 1.5-4 with δ = (π f μ0 σ)^-1/2, σ = 10³ S/m (argon, 8000 K; PW055-V01, -V02), r = D/2; indicative only.\n"
-         "Power in (b): rated generator output (VKI, Song, ICP-OES) or plasma/discharge power (others); line = stated range.\n"
-         "Values and quotes in supply_values.csv (PW055-PW061, SRC009).", fontsize=7, color=MUTED, va="top")
-for ext in ("png", "svg"):
-    fig.savefig(ROOT / "figures" / f"icp_frequency_scale.{ext}", dpi=200, bbox_inches="tight")
-print("wrote figures/icp_frequency_scale.png/.svg")
-# Clean version for Supporting Information 1: no title or footnote (both go in the caption), panel labels.
+# No title or footnote (both are in the SI caption); panel labels.
 ttl.set_visible(False)
-foot.set_visible(False)
 for a, lab in ((ax1, "(a)"), (ax2, "(b)")):
     a.text(-0.12, 1.0, lab, transform=a.transAxes, fontsize=9, color=INK, fontweight="bold")
 for ext in ("png", "pdf"):
