@@ -44,6 +44,7 @@ Actions without a name were decided by Claude; BB's decisions are marked (BB, da
 | SRC013 Andersen 2020 | 2026-11-20 | Codex desktop (version not recorded) | as above | 0.9 | manuscript and ESI. Not strictly blind: our extraction was the worked example until its outputs were removed for this run |
 | SRC027 Kaufmann 2026 | 2026-11-26 | Codex desktop (version not recorded) | GPT-6.1 Sol (user specified) | 0.9 | manuscript (no ESI); DRM runs only; GPT saw Wanten SRC015 outputs as context, not our SRC027 files |
 | SRC029 Sun 2021 | 2026-11-29 | Codex desktop (version not recorded) | GPT-6.1 Sol (user specified) | 0.9 | manuscript (no ESI); GPT saw the Kelly SRC011 outputs as context, not our Sun extraction |
+| SRC030 Chun 2019 | 2026-11-29 | Codex desktop (version not recorded) | GPT-6.1 Sol (user specified) | 0.9 | manuscript (updated version) and correction; not our extraction |
 
 ## Summary by paper
 
@@ -103,6 +104,10 @@ Actions without a name were decided by Claude; BB's decisions are marked (BB, da
 | XR017 | 2026-11-29 | SRC029 selectivities (E015) | 'H to H2 97.3 %, C to CO 95.6 %', read in SI_2 as 97 % of the hydrogen in H2 | selectivity among measured gaseous reformates only, not a converted-atom closure | Eqs. (2)-(3) exclude CH4 and CO2, and water and solid carbon are not measured, so GPT is right | corrected |
 | XR018 | 2026-11-29 | SRC029 temperature in tables | 1108 K (~835 degC) at 0.15 m | 760 K (~487 degC) at 0.39 m (outlet) | both are the reported thermocouple profile; 0.15 m matches the 15 cm exhaust temperature used for Kelly in Table 1 | kept ours |
 | XR019 | 2026-11-29 | SRC029 operating points | 10, 15, 20, 25 slm (15 and 20 slm from Fig. 7) | 10 and 25 slm only (text values) | the synthesis uses 10 slm (headline) and 25 slm only; the figure readings stay in the extraction, labelled approximate | kept ours |
+| XR020 | 2026-11-29 | SRC030 catalyst temperature (E006) | ~550-650 C (text) | text conflicts with the corrected Fig. 3b: inner 700-1290 C, outer (catalyst) ~555-590 C | checked against correction.pdf p. 4: GPT is right | corrected (figure used, conflict recorded) |
+| XR021 | 2026-11-29 | SRC030 appraisal | Q4 partly, Q6 yes, Q1 yes | Q4 no, Q6 partly, Q1 partly | Q4: no balance reported (reviewer recalculation only), as XR015. Q6: no catalyst-only thermal control. Q1: forward and reflected power measured, reflected < 1 %, which meets Q1 as for Kelly | corrected Q4, Q6; kept Q1 |
+| XR022 | 2026-11-29 | SRC030 confidence | conversion lower, energy moderate | conversion moderate, energy lower | both note the analyser error, the H balance (74 %) and the H2 mass-rate error; GPT puts the weight on the power convention, ours on the corrected product data | corrected: both lower (BB, 2026-11-29) |
+| XR023 | 2026-11-29 | SRC030 values | X, flows, SEI_CH4 269, EC_CH4 630 / 331, eta 36.8 / 62.1 %, H2 0.089 kg/h, balances | identical | - | agreed |
 
 ## Closing summary (reforming, 2026-11-20)
 
@@ -140,5 +145,13 @@ Update 2026-11-29: the "human verification pending" status above was written at 
 - **Differences logged:** XR016-XR019.
 - **Corrections to our extraction:** one wording correction (XR017) and the energy confidence (XR016, BB); no values change.
 - **BB decision:** energy confidence lowered to lower (XR016, 2026-11-29).
+- **Status:** ai_checked; no human check yet.
+
+## Addendum (SRC030 Chun 2019, 2026-11-29)
+
+- **Agreed:** every value: 3 kW, 15 + 15 L/min; X_CH4/X_CO2 42.7/32.9 % and 81.2/69.3 %; SEI_CH4 269, EC_CH4 630 and 331 kJ/mol at 22.414 L/mol (+9 % at 25 degC); author efficiency 36.8 and 62.1 % with CH4 injected in the denominator; reported H2 mass rate about twice the H2 flow; C/H/O recoveries 98/97/103 % and 95/74/101 %.
+- **Differences logged:** XR020-XR023.
+- **Corrections to our extraction:** catalyst temperature from the corrected Fig. 3b (XR020); Q4 and Q6 (XR021). No values change.
+- **BB decision:** conversion and energy confidence both lower (XR022, 2026-11-29).
 - **Status:** ai_checked; no human check yet.
 

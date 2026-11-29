@@ -4,7 +4,7 @@ Plasma steam, dry and mixed methane reforming (SMR +206, DRM +247 kJ/mol CH4 at 
 
 ## Studies
 
-17 sources, one folder each. Every folder holds a summary of the headline results, the full extraction (citation, DOI, reporting quality, gaps, check status and the SHA-256 of the document used), the evidence records (value, page, locator and quote) and, where reviewer calculations were made, the script that reproduces them. Source documents are not distributed.
+18 sources, one folder each. Every folder holds a summary of the headline results, the full extraction (citation, DOI, reporting quality, gaps, check status and the SHA-256 of the document used), the evidence records (value, page, locator and quote) and, where reviewer calculations were made, the script that reproduces them. Source documents are not distributed.
 
 | ID | Study | Route | Activation | Role | Human check | Records |
 |---|---|---|---|---|---|---|
@@ -25,6 +25,7 @@ Plasma steam, dry and mixed methane reforming (SMR +206, DRM +247 kJ/mol CH4 at 
 | SRC015 | [Wanten et al. 2022, J. CO2 Util.](Wanten_JCOU_2022_GlowDischarge_DRM/) | DRM | confined DC glow, 0.15 kW | plasma | headline | [summary](Wanten_JCOU_2022_GlowDischarge_DRM/short_summary.txt) · [extraction](Wanten_JCOU_2022_GlowDischarge_DRM/outputs/extraction.md) · [evidence](Wanten_JCOU_2022_GlowDischarge_DRM/outputs/evidence.csv) · [calculations](Wanten_JCOU_2022_GlowDischarge_DRM/outputs/calculations.py) |
 | SRC027 | [Kaufmann et al. 2026, J. CO2 Util.](Kaufmann_JCOU_2026_GlowArc_DRM/) | DRM | rotating DC glow-to-arc, 0.5-1.4 kW | plasma | headline | [summary](Kaufmann_JCOU_2026_GlowArc_DRM/short_summary.txt) · [extraction](Kaufmann_JCOU_2026_GlowArc_DRM/outputs/extraction.md) · [evidence](Kaufmann_JCOU_2026_GlowArc_DRM/outputs/evidence.csv) · [calculations](Kaufmann_JCOU_2026_GlowArc_DRM/outputs/calculations.py) |
 | SRC029 | [Sun et al. 2021, J. CO2 Util.](Sun_JCOU_2021_MW_DRM/) | DRM | microwave, 2.45 GHz, 2 kW | plasma | none | [summary](Sun_JCOU_2021_MW_DRM/short_summary.txt) · [extraction](Sun_JCOU_2021_MW_DRM/outputs/extraction.md) · [evidence](Sun_JCOU_2021_MW_DRM/outputs/evidence.csv) · [calculations](Sun_JCOU_2021_MW_DRM/outputs/calculations.py) |
+| SRC030 | [Chun et al. 2019, Catalysts](Chun_Catalysts_2019_MW_DRM/) | DRM | microwave, 2.45 GHz, 3 kW, + Ni catalyst on plasma waste heat | plasma | none | [summary](Chun_Catalysts_2019_MW_DRM/short_summary.txt) · [extraction](Chun_Catalysts_2019_MW_DRM/outputs/extraction.md) · [evidence](Chun_Catalysts_2019_MW_DRM/outputs/evidence.csv) · [calculations](Chun_Catalysts_2019_MW_DRM/outputs/calculations.py) |
 
 "Headline" means the operating points used in the manuscript were checked by BB against the source; "partial" means selected records only; "none" means no human check. Details are in [`human_checks/summary.csv`](../human_checks/summary.csv) and in each extraction.
 

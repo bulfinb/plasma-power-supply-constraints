@@ -52,7 +52,7 @@ DH = {"SMR": 206, "DRM": 247}
 FIRED = [("NETL", 77.7, 340, 577), ("IEAGHG", 84.6, 315, 574)]   # name, X_CH4, EC_abs, EC_fired (build_synthesis FIRED)
 LABEL = {"Hrabovsky 2018 OP001": "Hrabovsky", "Hrabovsky 2018 OP005": "Hrabovsky", "Akande 2022 OP008": "Akande",
          "Hrycak 2023 OP002": "Hrycak", "Hrycak 2023 OP001": "Hrycak", "Zhu 2019 OP004": "Zhu",
-         "Geng 2022 OP002": "Geng", "Song 2020 OP013": "Song", "Kelly 2023 OP004": "Kelly", "Sun 2021 OP001": "Sun",
+         "Geng 2022 OP002": "Geng", "Song 2020 OP013": "Song", "Kelly 2023 OP004": "Kelly", "Sun 2021 OP001": "Sun", "Chun 2019 OP002": "Chun",
          "Kwon 2023 OP003": "Kwon", "Wanten 2022 OP006": "Wanten", "Kaufmann 2026 OP002": "Kaufmann", "Andersen 2020 OP001": "Andersen"}
 OFFSET = {   # label position relative to the filled (industrial-supply) marker: (dx, dy) points, ha, va
     "Hrabovsky 2018 OP001": ((6, -2), "left", "top"),
@@ -62,7 +62,8 @@ OFFSET = {   # label position relative to the filled (industrial-supply) marker:
     "Song 2020 OP013": ((6, 0), "left", "center"),
     "Wanten 2022 OP006": ((6, 0), "left", "center"),
     "Kelly 2023 OP004": ((6, 0), "left", "center"),
-    "Sun 2021 OP001": ((0, -6), "center", "top"),     # below the filled marker, clear of Hrabovsky 116 kW
+    "Sun 2021 OP001": ((0, -6), "center", "top"),
+    "Chun 2019 OP002": ((6, -3), "left", "center"),   # slightly low, clear of the Akande open marker     # below the filled marker, clear of Hrabovsky 116 kW
     "Kwon 2023 OP003": ((6, 0), "left", "center"),
     "Geng 2022 OP002": ((6, 0), "left", "center"),
     "Hrycak 2023 OP002": ((6, 0), "left", "center"),
@@ -122,8 +123,8 @@ for name, x, ec_abs, ec_fired in FIRED:
     ax.plot([ec_abs, ec_fired], [x, x], color=INK, lw=0.8, zorder=3)
     ax.plot(ec_fired, x, marker="h", ms=7, mfc=INK, mec=INK, ls="none", zorder=4)
     ax.plot(ec_abs, x, marker="h", ms=7, mfc="white", mec=INK, mew=1.2, ls="none", zorder=4)
-ax.annotate("fired SMR (heat)", (440, sum(x for _, x, _, _ in FIRED) / len(FIRED)), fontsize=7.5, color=INK,
-            ha="center", va="center")   # between the two reference lines
+ax.annotate("fired SMR (heat)", (440, min(x for _, x, _, _ in FIRED) - 2.9), fontsize=7.5, color=INK,
+            ha="center", va="center")   # below the lower reference line (the gap between them holds Chun 2019)
 
 # Joule-heated pilot (reviewer estimate)
 if joule:

@@ -1,0 +1,63 @@
+Chun et al. (2019) - dry reforming in a 3 kW, 2.45 GHz CO2 microwave plasma with a downstream Ni catalyst
+Source ID: SRC030. Catalysts 9, 292 (open access), corrected in Catalysts 9, 543. Experimental results.
+CO2 plasma with CH4 added; hybrid case adds a commercial Ni catalyst heated only by plasma waste heat.
+
+Scale: plasma scale 3 kW microwave power (forward, reflected < 1%). CO2 15 + CH4 15 L/min (CH4 0.669
+mol/min at 22.414 L/mol). No external heating: the catalyst (0.5 L, ~555-590 C in the corrected Fig. 3b) is heated by
+the plasma in an insulated reactor. Magnetron wall-plug efficiency not reported.
+
+Conversion (measured inlet and outlet flows): plasma only X_CH4 42.7%, X_CO2 32.9%; with the catalyst
+81.2% and 69.3%. C and O balances close at 95-103%, but H closes at only 74% with the catalyst. Data
+re-measured after an analyser error (correction).
+
+Energy (power basis = microwave power; no external heat): SEI 6.0 kJ/L; SEI_CH4 269 kJ/mol; EC_CH4 630
+kJ/mol plasma only and 331 kJ/mol with the catalyst. Author metric: (LHV H2 + CO) / (P + LHV of CH4
+injected) 36.8% and 62.1%, reproduced. The reported H2 mass rate (0.177 kg/h, 59.1 g/kWh) is about twice
+the value implied by the reported H2 flow (0.089 kg/h, ~30 g/kWh).
+
+Duration: catalyst temperatures recorded over 1 h; time on stream otherwise not reported.
+
+Reporting quality: conversion/product results lower confidence (analyser error and re-measurement,
+hydrogen balance 74%, H2 mass-rate error); energy results lower confidence (well-defined power
+boundary and authors' efficiency reproduced, but flow reference inferred and data re-measured; BB 2026-11-29).
+
+Gaps: flow reference conditions; hydrogen balance; time on stream.
+
+Traceability: manuscript.pdf pp. 1-16 and correction.pdf p. 1; SRC030-E001-E015. Calculations
+C001-C005, E041-E043; outputs/calculations.py. Details: outputs/extraction.md and outputs/evidence.csv.
+
+Prepared 2026-11-29 by Claude (AI); ai_checked; human check: none.
+
+Comparison tables (experimental conditions)
+NR = not reported; NA = not applicable; ~ = approximate.
+
+1. Route, scale and conditions
+Source / OP     | Route | Reactor / activation / catalyst                | CH4 feed (mol/min) | CH4:CO2:H2O (other) | T (degC; loc.)     | p (bar) | Scale as reported
+Chun 2019 OP001 | DRM   | 2.45 GHz MW torch / none [1]                   | 0.669 [2]          | 1:1:0               | NR                 | ~1.01   | 30 L/min; 3 kW
+Chun 2019 OP002 | DRM   | 2.45 GHz MW torch / Ni catalyst, waste heat [1] | 0.669 [2]         | 1:1:0               | ~555-590; cat. [3] | ~1.01   | 30 L/min; 3 kW
+[1] CO2 swirl plasma with CH4 added; catalyst Clariant HyProGen R-70, 0.5 L, GHSV 5160 1/h, in an
+    insulated annulus around the plasma zone. SRC030-E004, E005.
+[2] Flow reference conditions not stated; 22.414 L/mol reproduces the authors' efficiencies (C004).
+[3] Outer (catalyst) thermocouples after ~1 h, corrected Fig. 3b; the text's ~650 C inner value
+    conflicts with the figure (inner 700-1290 C). SRC030-E006.
+
+2. Mass balance
+Source / OP     | X_CH4 (%) | X_CO2 (%) | Products (value; units/basis)                    | Balance closure       | Duration (h; basis) | Conv. conf.
+Chun 2019 OP001 | 42.7      | 32.9      | H2 11.91, CO 10.71 L/min (dry)                   | C 98, H 97, O 103% [4] | NR                  | lower
+Chun 2019 OP002 | 81.2      | 69.3      | H2 16.54, CO 21.1 L/min (dry)                    | C 95, H 74, O 101% [4] | ~1 (temperatures)   | lower
+[4] Reviewer balances from the reported flows (C002, E041). Data re-measured after an analyser error
+    (E002). Solid carbon described as negligible, not quantified (E013).
+
+3. Energy
+Source / OP     | P (W; boundary)        | External heat | SEI (as reported) | SEI_CH4 (kJ/mol) | EC_CH4 (kJ/mol) | Author efficiency (def.) | Energy conf.
+Chun 2019 OP001 | 3000; MW fwd, refl.<1% | no            | NR (6.0 kJ/L)     | 269              | 630             | 36.8% [5]                | lower
+Chun 2019 OP002 | 3000; MW fwd, refl.<1% | no [6]        | NR (6.0 kJ/L)     | 269              | 331             | 62.1% [5]                | lower
+[5] (LHV H2 + LHV CO) / (P + LHV of CH4 injected), Eq. (6); reproduced (C004). EC_CH4 +9% at 24.45
+    L/mol. SRC030-E011; C003 (E042).
+[6] Catalyst heated by plasma waste heat only. SRC030-E006.
+
+4. Plasma parameters (plasma-on rows only)
+Source / OP     | Discharge / regime           | Supply / frequency   | Voltage | P_plasma (W; method)    | Gas T (K; method)      | Other diagnostics
+Chun 2019 OP001 | MW torch, thermal CO2 plasma | magnetron / 2.45 GHz | NA      | 3000; fwd, refl. <1%    | 6760; OES C2 Swan [7]  | axial OES species
+Chun 2019 OP002 | MW torch, thermal CO2 plasma | magnetron / 2.45 GHz | NA      | 3000; fwd, refl. <1%    | 6760; OES C2 Swan [7]  | BET, XRD of catalyst
+[7] CO2 plasma at 15 L/min without CH4, plasma axis. SRC030-E014.

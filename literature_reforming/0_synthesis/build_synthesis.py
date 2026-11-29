@@ -83,6 +83,11 @@ ROWS = [
     R("Sun 2021 OP001", "SRC029", "DRM", "MW 2.45 GHz", "M2", 0.223, "1:1:0", "~835 TC 0.15 m", 2.0, "forward MW",
       "none", "96.4", "90.7", 538, (558, 558), "NR", "M", "L", True, "SRC029-E011, E041, E042",
       "forward power, tuned (reflected NR); carbon balance forced; 22.414 L/mol"),
+    R("Chun 2019 OP002", "SRC030", "DRM", "MW 2.45 GHz + Ni cat.", "M2", 0.669, "1:1:0", "~555-590 cat.", 3.0, "absorbed MW",
+      "none (cat. on plasma waste heat)", "81.2", "69.3", 269, (331, 331), "~1 h (temperatures)", "L", "L", True,
+      "SRC030-E003, E009, E010, E042", "reflected < 1%; corrected data (analyser error); H balance 74%; 22.414 L/mol"),
+    R("Chun 2019 OP001", "SRC030", "DRM", "MW 2.45 GHz", "M2", 0.669, "1:1:0", "NR", 3.0, "absorbed MW",
+      "none", "42.7", "32.9", 269, (630, 630), "NR", "L", "L", False, "SRC030-E009, E010, E042", "plasma-only control"),
     R("Sun 2021 OP004", "SRC029", "DRM", "MW 2.45 GHz", "M2", 0.558, "1:1:0", "~570 TC 0.15 m", 2.0, "forward MW",
       "none", "41.3", "30.6", 215, (521, 521), "NR", "M", "L", False, "SRC029-E014, E041, E042", ""),
     R("Kwon 2023 OP003", "SRC014", "DRM", "AC rotating GA + quench", "K1", 0.268, "1:1:0 (+50% N2)", "~370 TC1", 1.668,
@@ -251,7 +256,7 @@ Conf. = confidence in conversion / energy results from the extraction (H higher,
              "conflicts with the corrigendum composition; the headline uses the carbon-based 83.1% from that "
              "composition (OP008, 62 lpm, 32 kW; no soot assumed), lower confidence.",
              "[5] Kwon feeds 50% N2; Hrycak and Akande add steam from a separate vaporizer. Unit scale: Hrabovsky "
-             "~90-120 kW, Akande 17-47 kW, Song 22-27 kW, Hrycak 4.5-6.5 kW, Kwon ~1.7 kW, Kaufmann 0.5-1.4 kW, Sun 2 kW, Kelly 1 kW; Zhu, Wanten, "
+             "~90-120 kW, Akande 17-47 kW, Song 22-27 kW, Hrycak 4.5-6.5 kW, Kwon ~1.7 kW, Kaufmann 0.5-1.4 kW, Chun 3 kW, Sun 2 kW, Kelly 1 kW; Zhu, Wanten, "
              "Geng and Andersen are 15-250 W lab reactors."]
     parts.append("## Notes\n\n" + "\n".join(notes) + "\n")
     parts.append("""## 6. Reading the tables (reviewer summary, for the narrative)
@@ -263,7 +268,7 @@ Conf. = confidence in conversion / energy results from the extraction (H higher,
   impossible H2 rate), Song ~1080-1140 (22 kW) and Hrabovsky ~1200-1310 (120 kW, the only process-complete
   figure: the torch raises its own steam). Against fired SMR this is ~1-4x the absorbed heat and ~0.5-2.3x the
   fuel energy, but electricity against heat. Conversion 66-97% at these points; 94-99% costs ~1300-2400.
-- Lab-scale points (paper boundary): Zhu 490 (Ni catalyst, steam excluded), Kaufmann 971 (1.4 kW; 574 at 0.5 kW and 42%), Sun 558 (2 kW, 96% conversion), Kelly 581,
+- Lab-scale points (paper boundary): Zhu 490 (Ni catalyst, steam excluded), Kaufmann 971 (1.4 kW; 574 at 0.5 kW and 42%), Chun 331 (3 kW, 81%, Ni catalyst on plasma waste heat; 630 plasma only), Sun 558 (2 kW, 96% conversion), Kelly 581,
   Kwon 740, Wanten 813, Geng 1120-1490
   (furnace excluded), Andersen ~8100 kJ/mol (DBD).
 - Joule heating converts at equilibrium (85-98%) and runs for 80-1535 h, but no paper gives power and feed at
