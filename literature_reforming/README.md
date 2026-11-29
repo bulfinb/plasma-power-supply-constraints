@@ -29,6 +29,8 @@ Plasma steam, dry and mixed methane reforming (SMR +206, DRM +247 kJ/mol CH4 at 
 
 "Headline" means the operating points used in the manuscript were checked by BB against the source; "partial" means selected records only; "none" means no human check. Details are in [`human_checks/summary.csv`](../human_checks/summary.csv) and in each extraction.
 
+Not extracted but used: Chun, Hong & Choi (2017), *J. CO2 Util.* 19, 221-229 (selection record R015). It was excluded because its reported outlet flows break the oxygen balance; only its 6 kW operating power, checked by BB, is used, to set the 2.45 GHz reforming value in Fig. 5 (see [search_and_selection_log.md](logs/search_and_selection_log.md)).
+
 ## Method, logs and synthesis
 
 | File | Contents |
