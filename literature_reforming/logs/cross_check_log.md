@@ -155,3 +155,7 @@ Update 2026-11-29: the "human verification pending" status above was written at 
 - **BB decision:** conversion and energy confidence both lower (XR022, 2026-11-29).
 - **Status:** ai_checked; no human check yet.
 
+## Addendum (R015 Chun 2017, excluded; 2026-11-29)
+
+GPT-6.1 Sol (Codex desktop, version not recorded) extracted Chun, Hong & Choi (2017) blind, after our assessment and before the exclusion was logged. It is not an extracted source here, so no XR rows are needed. It confirms each reason for the exclusion: four-gas balance C 99.9 %, H 77.9 %, O 114.1 % at 6 kW; reported H2 mass rate (0.24 kg/h) about twice that implied by the 22.42 L/min H2 flow; CO2 and CH4 conversion values swapped in the results text; EC_CH4 ~556 kJ/mol at 22.414 L/mol, the same position as Sun 2021. GPT also notes a tube-length conflict (90 vs 300 mm) and an H2:CO ratio that does not match the flows. Decision: excluded (BB); the 6 kW operating power, checked by BB, is used only for scale.
+
