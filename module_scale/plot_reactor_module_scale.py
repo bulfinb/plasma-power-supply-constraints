@@ -9,7 +9,7 @@ These are electrical operating powers, not throughput or industrial size limits.
 Reported measurement boundaries differ; no supply-efficiency corrections are made.
 Multi-discharge assemblies are excluded rather than assuming equal power sharing.
 
-Writes module_scale/reactor_module_scale.csv (selected bars with their evidence), reactor_module_scale.caption.txt
+Writes module_scale/reactor_module_scale.csv (selected bars with their evidence, boundary and notes)
 and figures/reactor_module_scale.png/.svg/.pdf, and copies the pdf/png to manuscript/figures/ when that local
 folder exists.
 Run from the repository root: ~/.venvs/science/bin/python module_scale/plot_reactor_module_scale.py
@@ -175,15 +175,10 @@ def main():
         for extension in ("pdf", "png"):
             shutil.copy(FIG.with_suffix("." + extension), MS_FIG / f"reactor_module_scale.{extension}")
 
-    caption = """Largest reported single-module electrical powers for plasma reforming and CO2 splitting in the reviewed studies. † Plug input for one active gliding-arc node; other bars use the reported arc, microwave or deposited-power boundary. Blank positions: no reviewed example. Bars show the upper reported experimental power for each reactor category and application, using source-wide operating ranges where available rather than only the headline energy/conversion points. Equipment ratings and projected scale-up powers are excluded. DC arc torch: Hrabovsky et al. (2018), 136 kW reported range maximum (matched reforming points reach 120 kW); 915 MHz microwave: Akande and Lee (2022), 50 kW reported range maximum (extracted tests reach 47 kW), and Bongers et al. (2017), 10 kW; ICP: Song et al. (2020), 27 kW; 2.45 GHz microwave: Kelly et al. (2023), 1 kW, and Kiefer et al. (2024)/Hecimovic et al. (2023), 2.7 kW on the same torch; gliding arc: Kwon et al. (2023), 1.672 kW, and O'Modhrain et al. (2024), approximately 1.48 kW plug input with one active node; glow/glow-to-arc: Kaufmann et al. (2026), 1.66 kW plasma power (rotating DC glow-to-arc, power-electronic current control), and Renninger et al. (2022), approximately 220 W; DBD: Andersen et al. (2020), 45 W, and Van Laer and Bogaerts (2015), approximately 37 W reconstructed plasma power; nanosecond pulsed: Yong et al. (2023), 30 W deposited power in a batch reactor.
-
-The one-node gliding-arc point is not the 7.1 kW five-node assembly or the 9.5 kW seven-node assembly; gas still flows through inactive nodes. Multi-node total powers are excluded rather than divided by the number of nodes. The gliding-arc plug boundary includes supply losses and cannot be equated directly to discharge power. Other boundaries also differ: Hrabovsky reports torch electrical input, Song's RF boundary is ambiguous, and Bongers does not specify forward versus absorbed microwave power. Bars are not harmonised to absorbed power or wall-plug power. Approximation signs denote rounded/reconstructed ranges; they are not uncertainty intervals. Blank categories indicate no example in this reviewed collection, not that the technology cannot operate on that reaction. Demonstrated power does not establish useful production rate, efficiency, durability, pressurised operation or a maximum feasible reactor size. Akande's product-yield inconsistencies remain unresolved; its power range is included solely as reported operating scale.
-"""
-    STEM.with_suffix(".caption.txt").write_text(caption, encoding="utf-8")
     for (app, index), row in sorted(selected.items()):
         print(f"{app:14} {CATEGORIES[index].replace(chr(10), ' '):29} "
               f"{row['power_kw']:8.3g} kW  {row['source']}  [{row['boundary']}]")
-    print(f"Saved {FIG.parent.relative_to(ROOT)}/ and {STEM.relative_to(ROOT)}.csv/.caption.txt")
+    print(f"Saved {FIG.parent.relative_to(ROOT)}/ and {STEM.relative_to(ROOT)}.csv")
 
 
 if __name__ == "__main__":

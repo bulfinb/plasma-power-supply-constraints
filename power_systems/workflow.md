@@ -15,8 +15,8 @@ This folder holds data on industrial power supplies: efficiency, unit power, fre
    - `aliases`: IDs used for the same source in earlier notes (S, T and D series before 2026-11-10);
    - `doc_type` and `quality_tier` (section 3);
    - `document_date`: the date printed on the document or page, or `undated`;
-   - `status`: `active` (local copy held), `to_retrieve` (no copy yet; see [BB_search.txt](notes/BB_search.txt)) or `dropped`.
-5. Sources that need a human to retrieve them go into BB_search.txt. Quotes to request from vendors go into [suggested_quote_requests.txt](notes/suggested_quote_requests.txt).
+   - `status`: `active` (local copy held), `to_retrieve` (no copy yet) or `dropped`.
+5. Sources that need a human to retrieve them are retrieved by BB and saved to `source_archive/<PW ID>/`.
 
 ## 3. Quality tiers
 
@@ -77,7 +77,7 @@ the frequency rating of their supporting equipment (currently K2 at 400 kHz).
 
 ## 6. Folder layout, notes, scripts and figures
 
-- `notes/` holds the written analysis: [scaleup_assessment.md](notes/scaleup_assessment.md), [supply_maturity_niche.md](notes/supply_maturity_niche.md), [reactor_matching.md](notes/reactor_matching.md). Notes cite value IDs or source IDs, not search summaries.
+- `notes/` holds the written analysis: [scaleup_assessment.md](notes/scaleup_assessment.md), and the relevance review that led to the dropped sources ([relevance_review_2026-11-23.md](notes/relevance_review_2026-11-23.md)); peer-reviewed supply papers are registered in [plasma_powersupply_literature.md](notes/plasma_powersupply_literature.md). Notes cite value IDs or source IDs, not search summaries.
 - `results/` holds the data tables (source_register.csv, supply_values.csv, supply_classes.csv, discharge_supply_map.csv) and the scripts that read them; figures are written to `results/figures/`, and the human-check worksheet to `logs/`. Logs (processing, cross-check, human-check checklist and worksheet) are in `logs/`. Scripts do not contain data values except documented constants (e.g. currency conversion factors with their source).
 - Dropped sources (status `dropped` in the register) keep their value rows for the record; the scripts skip them in figures and the check worksheet. A source is dropped when it is not used in a class range or projection, sets no class extreme in the figures, and is not needed for the cost or lifetime discussion.
 

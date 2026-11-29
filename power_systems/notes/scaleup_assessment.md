@@ -116,4 +116,4 @@ Reference lines: SMR 206, DRM 247 kJ/mol CH4. Values exclude steam raising, furn
 
 ## Sources
 
-All sources are in [source_register.csv](../results/source_register.csv) under PW IDs, with the IDs used in this note before 2026-11-10 (T01-T23) listed as aliases. Two values (PW010, the SAIREM guide, optional) come from a source without a local copy and are marked `unverified` in supply_values.csv; see [../BB_search.txt](BB_search.txt).
+All sources are in [source_register.csv](../results/source_register.csv) under PW IDs, with the IDs used in this note before 2026-11-10 (T01-T23) listed as aliases. Two values (PW010, the SAIREM guide) came from a source without a local copy; they are marked `unverified` and the source was dropped.
