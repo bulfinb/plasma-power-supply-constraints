@@ -34,7 +34,7 @@ Indicative wall-basis EC_CH4 = reported EC_CH4 / eta_supply, using the class ran
 | M2 | 2.45 GHz magnetron, up to 15 kW | 0.63-0.72 (datasheet rated input 0.63-0.70; supply x tube ~0.59-0.71; measured 0.72, Kiefer 2024) | ~1,000 USD/kW (2024, scope not stated) | >15,000 h expected (vendor); 6,000-15,000 h (tier 3); 1-3 years (2024 review) | PW050-V05, -V06, PW045-V01, PW046-V02, -V04, -V05, PW044-V01, PW031-V03 |
 | M3 | 2.45 GHz GaN solid-state | 0.56-0.70 (amplifier/head only); LDMOS ~60%, GaN ~65% expected | ~3,000 USD/kW (LDMOS, 2024); 5-10x magnetron per W (tier 3) | ~10 years | PW018-V01, PW019-V01, PW046-V01, -V06 to -V09, PW031-V01 |
 | P1 | Nanosecond pulsed | 0.45-0.92 (load-dependent) | ~5,000 EUR/kW (2009 estimate); 20,000-30,000 EUR/kW state of the art (2009) | NR | PW028-V01, PW029-V01, -V02, -V03, -V04 |
-| H1 | CW klystron (context) | 0.60-0.63 (tube only); ~0.25 HV DC to average RF for a 1 MW-peak pulsed radar transmitter (PW015-V06, calculated) | >5 USD/W (klystrons) | NR | PW014, PW011-V01, PW016-V01, PW020-V03 |
+| H1 | CW klystron (context) | 0.60-0.63 (tube only); ~0.25 HV DC to average RF for a 1 MW-peak pulsed radar transmitter (PW015-V06, calculated; source dropped 2026-11-30) | >5 USD/W (klystrons) | NR | PW014, PW011-V01, PW016-V01, PW020-V03 |
 
 Scale evidence: induction supplies of 16 MW per unit and 126 MW installed (PW001-V01, -V03); 915 MHz microwave containers of "several megawatts" from 100 kW units (PW012-V03); Monolith's plasma methane pyrolysis expansion contracted 2,000 GWh/y of electricity, ~228 MW average (PW036-V01, -V02; reviewer arithmetic). Joule benchmark: Topsoe states its eREACT reactor needs ~1 kWh per Nm3 H2, ~81 kJ/mol H2 (PW037-V01; vendor claim, plant boundary not stated).
 
