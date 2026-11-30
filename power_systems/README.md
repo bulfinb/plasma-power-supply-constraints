@@ -17,7 +17,7 @@ Top level: README and workflow. `results/` holds the data tables, the scripts an
 | [notes/scaleup_assessment.md](notes/scaleup_assessment.md) | Efficiency chain, class table, indicative wall-basis EC_CH4 for the reforming sources |
 | [results/](results/) (scripts) | `plot_manuscript_figure.py` (Fig. 2), `plot_supply_values.py` (SI 1: power and efficiency against frequency), `plot_icp_frequency_scale.py` (SI 1: ICP torch frequency against diameter and power), `scaleup_wall_basis.py` (writes `scaleup_wall_basis.csv`, the wall-basis EC_CH4 table), `requirements.txt` |
 | [results/figures/](results/figures/) | Figures produced by the scripts |
-| [notes/relevance_review_2026-11-23.md](notes/relevance_review_2026-11-23.md) | Relevance review that led to the 16 dropped sources |
+| [notes/relevance_review_2026-11-23.md](notes/relevance_review_2026-11-23.md) | Relevance review that led to 15 of the 17 dropped sources (PW049 and PW015 were dropped separately; reasons in the register) |
 | `source_archive/` | Local copies, one folder per PW ID (gitignored; not redistributed) |
 
 ## Status (2026-11-29)
