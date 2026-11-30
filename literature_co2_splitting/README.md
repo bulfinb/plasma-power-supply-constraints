@@ -37,6 +37,6 @@ Plasma CO2 splitting (CO2 -> CO + 1/2 O2, +283 kJ/mol at 298 K), with and withou
 | [0_synthesis/co2_synthesis.csv](0_synthesis/co2_synthesis.csv) | One row per operating point: route, supply class, conversion, EC_CO at the reported boundary and at the wall, carbon use, evidence IDs |
 | [0_synthesis/co2_synthesis_tables.md](0_synthesis/co2_synthesis_tables.md) | The same, as readable tables with notes |
 | [0_synthesis/build_synthesis.py](0_synthesis/build_synthesis.py) | Builds the synthesis from the operating points recorded in the study summaries and the supply classes |
-| [0_synthesis/rwgs_benchmark.py](0_synthesis/rwgs_benchmark.py) | PEM electrolysis + RWGS benchmark, our estimate ([result](0_synthesis/rwgs_benchmark.csv); needs cantera) |
+| [0_synthesis/rwgs_benchmark.py](0_synthesis/rwgs_benchmark.py) | PEM electrolysis + RWGS benchmark, estimated ([result](0_synthesis/rwgs_benchmark.csv); needs cantera) |
 | [0_synthesis/plot_manuscript_figure.py](0_synthesis/plot_manuscript_figure.py), [0_synthesis/make_latex_table.py](0_synthesis/make_latex_table.py) | Fig. 4 ([png](0_synthesis/figures/manuscript_figure.png)) and Table 2 ([co2_table.tex](0_synthesis/co2_table.tex)) |
 | [0_synthesis/plot_x_vs_eta.py](0_synthesis/plot_x_vs_eta.py) | CO2 conversion against LHV efficiency ([png](0_synthesis/figures/co2_x_vs_eta_lhv.png); working figure, not in the manuscript) |

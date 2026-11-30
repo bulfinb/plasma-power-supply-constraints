@@ -7,7 +7,7 @@ This repository accompanies an analysis of plasma-driven methane reforming and C
 | Topic | Reaction (298 K) | Benchmarks | Folder | Sources |
 |---|---|---|---|---|
 | Methane reforming | SMR +206, DRM +247 kJ/mol CH4 | Joule-heated eSMR pilot; fired SMR design studies | [literature_reforming/](literature_reforming/) | 13 plasma studies, 5 benchmark sources |
-| CO2 splitting | CO2 -> CO + 1/2 O2, +283 kJ/mol | Solid oxide electrolysis (SOEC); PEM electrolysis + RWGS (our estimate) | [literature_co2_splitting/](literature_co2_splitting/) | 10 plasma studies, 2 SOEC sources |
+| CO2 splitting | CO2 -> CO + 1/2 O2, +283 kJ/mol | Solid oxide electrolysis (SOEC); PEM electrolysis + RWGS (estimated) | [literature_co2_splitting/](literature_co2_splitting/) | 10 plasma studies, 2 SOEC sources |
 | Power supplies | - | Industrial supplies by technology class | [power_systems/](power_systems/) | 50 supply sources, 201 values |
 
 ## Guide to the paper
