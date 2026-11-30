@@ -8,7 +8,7 @@ This repository accompanies an analysis of plasma-driven methane reforming and C
 |---|---|---|---|---|
 | Methane reforming | SMR +206, DRM +247 kJ/mol CH4 | Joule-heated eSMR pilot; fired SMR design studies | [literature_reforming/](literature_reforming/) | 13 plasma studies, 5 benchmark sources |
 | CO2 splitting | CO2 -> CO + 1/2 O2, +283 kJ/mol | Solid oxide electrolysis (SOEC); PEM electrolysis + RWGS (estimated) | [literature_co2_splitting/](literature_co2_splitting/) | 10 plasma studies, 2 SOEC sources |
-| Power supplies | - | Industrial supplies by technology class | [power_systems/](power_systems/) | 49 supply sources, 208 values |
+| Power supplies | - | Industrial supplies by technology class | [power_systems/](power_systems/) | 48 supply sources, 207 values |
 
 ## Guide to the paper
 
@@ -90,7 +90,7 @@ The studies are listed, with links to their records and human-check status, on t
 |---|---|---|
 | Methane reforming | 13 plasma studies, 5 benchmark sources | [literature_reforming/README.md](literature_reforming/README.md) |
 | CO2 splitting | 10 plasma studies, 2 SOEC sources | [literature_co2_splitting/README.md](literature_co2_splitting/README.md) |
-| Power supplies | 49 supply sources, 208 values | [power_systems/README.md](power_systems/README.md) and [source_register.csv](power_systems/results/source_register.csv) |
+| Power supplies | 48 supply sources, 207 values | [power_systems/README.md](power_systems/README.md) and [source_register.csv](power_systems/results/source_register.csv) |
 
 For the power-supply values, the values behind each adopted efficiency range and the extreme points in Fig. 2 have a human check (status `human_verified` in `supply_values.csv`); the remaining values are AI-checked.
 

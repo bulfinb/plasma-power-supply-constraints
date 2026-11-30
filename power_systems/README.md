@@ -17,12 +17,12 @@ Top level: README and workflow. `results/` holds the data tables, the scripts an
 | [notes/scaleup_assessment.md](notes/scaleup_assessment.md) | Efficiency chain, class table, indicative wall-basis EC_CH4 for the reforming sources |
 | [results/](results/) (scripts) | `plot_manuscript_figure.py` (Fig. 2), `scaleup_wall_basis.py` (writes `scaleup_wall_basis.csv`, the wall-basis EC_CH4 table), `requirements.txt` |
 | [results/figures/](results/figures/) | Figures produced by the scripts |
-| [notes/relevance_review_2026-11-23.md](notes/relevance_review_2026-11-23.md) | Relevance review that led to 15 of the 19 dropped sources (PW049, PW015, PW057 and PW059 were dropped separately; reasons in the register) |
+| [notes/relevance_review_2026-11-23.md](notes/relevance_review_2026-11-23.md) | Relevance review that led to 15 of the 20 dropped sources (PW049, PW015, PW047, PW057 and PW059 were dropped separately; reasons in the register) |
 | `source_archive/` | Local copies, one folder per PW ID (gitignored; not redistributed) |
 
 ## Status (2026-11-29)
 
-- 68 sources registered, 49 active and 19 dropped (kept on record). 208 values are retained (from the active sources and six literature sources), each with location and quote: 47 human_verified, 159 ai_checked and 2 not yet checked (PW022-V05/V06, rectifier lifetimes added after the GPT cross-check).
+- 68 sources registered, 48 active and 20 dropped (kept on record). 207 values are retained (from the active sources and six literature sources), each with location and quote: 47 human_verified, 158 ai_checked and 2 not yet checked (PW022-V05/V06, rectifier lifetimes added after the GPT cross-check).
 - Human check (2026-11-27): the values behind each adopted efficiency range and the extreme points in the manuscript power-supply figure; one boundary description corrected (HC001), no value changed. Records in [../human_checks/](../human_checks/).
 - Re-extraction corrected several values cited before 2026-11-10; the changes are listed in [notes/scaleup_assessment.md](notes/scaleup_assessment.md).
 - Supply cost per kW is still sparse, especially for kHz inverters and RF generators.
