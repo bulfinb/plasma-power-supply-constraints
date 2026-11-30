@@ -255,5 +255,6 @@ Renumbered 2026-11-10: each amendment is now its own version. Extraction files w
 | 0.7 | 2026-11-10 | human-check and AI-error logs added (section 3b; ../human_checks/findings.csv and summary.csv) | - |
 | 0.8 | 2026-11-19 | reforming only: references to other topic folders removed (each topic has its own workflow) | - |
 | 0.9 | 2026-11-20 | after an external LLM consistency review: reported heat data noted for the scale-up assessment (section 4); fired references allowed as labelled reference cases in summaries (section 6); template asks for SHA-256 | - |
+| 0.9 (note) | 2026-11-30 | practice note, no new rule: during extraction, both models (Claude and the blind GPT cross-check) also recalculated C, H and O balances from reported outlet flows, reproduced the authors' derived values (conversion, SEI, efficiency) from their raw data, and flagged inconsistencies within a paper. These checks follow from section 3 items 4 and 6 and Q2-Q4, and are recorded here explicitly after the fact; findings are in each extraction (reviewer calculations, Q4) | - |
 
 Cite the version number in new extraction files.
