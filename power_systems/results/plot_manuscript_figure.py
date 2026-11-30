@@ -5,7 +5,7 @@ A simplified version of the SI 1 figure SI1_supply_power_efficiency_frequency (p
 - (a) unit power only: rated or family-maximum output of one supply unit. Installed systems, average power of
   pulsed transmitters, single devices and laboratory units are left out (installation sizes go in the caption).
 - (b) published efficiencies only, labelled by class. The adopted class ranges are not drawn: they are in the
-  manuscript tables and SI 1 (Table S4). Tube- and amplifier-only values (in the SI figure), torch thermal efficiencies
+  manuscript tables and SI 1 (Table S5). Tube- and amplifier-only values (in the SI figure), torch thermal efficiencies
   (downstream of the supply), supply-stage-only, system and pulsed values are left out, as is PW019-V02 (not used in any range).
 - Context classes (R1, R2, M3, H1) in grey; M3 drawn just right of 2.45 GHz. Projections and dropped sources are skipped.
 
