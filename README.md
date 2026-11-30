@@ -8,7 +8,7 @@ This repository accompanies an analysis of plasma-driven methane reforming and C
 |---|---|---|---|---|
 | Methane reforming | SMR +206, DRM +247 kJ/mol CH4 | Joule-heated eSMR pilot; fired SMR design studies | [literature_reforming/](literature_reforming/) | 13 plasma studies, 5 benchmark sources |
 | CO2 splitting | CO2 -> CO + 1/2 O2, +283 kJ/mol | Solid oxide electrolysis (SOEC); PEM electrolysis + RWGS (estimated) | [literature_co2_splitting/](literature_co2_splitting/) | 10 plasma studies, 2 SOEC sources |
-| Power supplies | - | Industrial supplies by technology class | [power_systems/](power_systems/) | 51 supply sources, 213 values |
+| Power supplies | - | Industrial supplies by technology class | [power_systems/](power_systems/) | 49 supply sources, 208 values |
 
 ## Guide to the paper
 
@@ -66,7 +66,7 @@ Python 3 with matplotlib; the PEM + RWGS benchmark and one study calculation (Fr
 | CO2 synthesis and Table 2 | `python3 literature_co2_splitting/0_synthesis/build_synthesis.py`<br>`python3 literature_co2_splitting/0_synthesis/make_latex_table.py` | operating points recorded in `build_synthesis.py`, `supply_classes.csv` |
 | Fig. 4 (CO2 splitting) and the efficiency view | `python3 literature_co2_splitting/0_synthesis/plot_manuscript_figure.py`<br>`python3 literature_co2_splitting/0_synthesis/plot_x_vs_eta.py` | `co2_synthesis.csv`, `rwgs_benchmark.csv` |
 | Fig. 5 (module scale) | `python3 module_scale/plot_reactor_module_scale.py` | both synthesis tables, study summaries, `human_checks/summary.csv` |
-| Fig. 2 and the SI 1 figures | `cd power_systems/results`<br>`python3 plot_manuscript_figure.py`<br>`python3 plot_supply_values.py`<br>`python3 plot_icp_frequency_scale.py`<br>`python3 scaleup_wall_basis.py` | `supply_values.csv`, `supply_classes.csv`, `source_register.csv` |
+| Fig. 2 and SI 1 | `cd power_systems/results`<br>`python3 plot_manuscript_figure.py`<br>`python3 scaleup_wall_basis.py` | `supply_values.csv`, `supply_classes.csv`, `source_register.csv` |
 
 What this reproduces, and what it does not:
 
@@ -90,7 +90,7 @@ The studies are listed, with links to their records and human-check status, on t
 |---|---|---|
 | Methane reforming | 13 plasma studies, 5 benchmark sources | [literature_reforming/README.md](literature_reforming/README.md) |
 | CO2 splitting | 10 plasma studies, 2 SOEC sources | [literature_co2_splitting/README.md](literature_co2_splitting/README.md) |
-| Power supplies | 51 supply sources, 213 values | [power_systems/README.md](power_systems/README.md) and [source_register.csv](power_systems/results/source_register.csv) |
+| Power supplies | 49 supply sources, 208 values | [power_systems/README.md](power_systems/README.md) and [source_register.csv](power_systems/results/source_register.csv) |
 
 For the power-supply values, the values behind each adopted efficiency range and the extreme points in Fig. 2 have a human check (status `human_verified` in `supply_values.csv`); the remaining values are AI-checked.
 
