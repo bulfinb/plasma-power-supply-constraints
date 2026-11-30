@@ -105,7 +105,7 @@ L += [" & ".join(row(r)) + r" \\" for r in plasma]
 L += [r"\midrule", rf"\multicolumn{{{NCOL}}}{{l}}{{\textit{{Benchmarks}}}} \\",
       " & ".join([rf"\citet{{{key(system['row_key'])}}}", r"SOEC system (design)", power(f(system["P_kW_at_boundary"])),
                   pressure(system["p_bar"]), "0.95 (design rectifier)"]) + r" \\",
-      rf"Our estimate$^{{r}}$ & PEM electrolysis + RWGS & -- & {P_RWGS:.0f} & vendor system value \\"]
+      rf"Estimated$^{{r}}$ & PEM electrolysis + RWGS & -- & {P_RWGS:.0f} & vendor system value \\"]
 L += [r"\bottomrule", r"\end{tabular}", r"\end{adjustbox}",
       r"\par\smallskip{\raggedright\footnotesize $^{p}$ Provisional range for nanosecond pulsed supplies "
       r"(Supporting Information~1)." "\n"
